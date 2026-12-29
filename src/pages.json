@@ -1,1 +1,5470 @@
-{}
+{
+ "fuel-ethanol": [
+  {
+   "tag": "p",
+   "text": "MEGA Engineering designs, manufactures, erects and commissions complete fuel ethanol and ENA plants, from feedstock preparation to dehydrated ethanol, with the utilities and effluent systems around them. Every plant is engineered by our own team and its key equipment is fabricated in our works near Pune."
+  },
+  {
+   "tag": "p",
+   "text": "Engineering for Efficient Ethanol Production"
+  },
+  {
+   "tag": "h2",
+   "text": "Every Stage of Ethanol Production Matters"
+  },
+  {
+   "tag": "p",
+   "text": "The performance of a fuel ethanol plant depends on how effectively its processes, equipment and supporting utilities work together. From feedstock preparation and fermentation to distillation, dehydration and effluent treatment, each stage requires careful engineering to achieve the desired production capacity, product quality and operational efficiency."
+  },
+  {
+   "tag": "li",
+   "text": "01Feedstock Characteristics and FlexibilityDifferent feedstocks, such as sugarcane juice, molasses and grains, have varying compositions and processing requirements. Plant engineering must account for these characteristics when determining feedstock preparation, process configuration and operating parameters."
+  },
+  {
+   "tag": "li",
+   "text": "02Fermentation and Ethanol RecoveryFermentation conditions influence alcohol yield and process performance. Downstream distillation and dehydration systems must be designed to recover ethanol efficiently and achieve the required fuel-grade product specifications."
+  },
+  {
+   "tag": "li",
+   "text": "03Energy Consumption and Heat IntegrationDistillation and evaporation are important energy-consuming stages in ethanol production. Appropriate equipment selection, process integration and heat recovery can help optimise steam consumption and overall plant energy requirements."
+  },
+  {
+   "tag": "li",
+   "text": "04Water Management and Effluent TreatmentEthanol production involves water consumption and the generation of process effluents. Engineering must consider water requirements, wastewater characteristics, treatment processes and opportunities for water recovery and reuse."
+  },
+  {
+   "tag": "li",
+   "text": "05By-Product Utilisation and RecoveryEthanol plants generate streams such as spent wash, spent lees, fermentation CO₂ and other process residues. Appropriate treatment and recovery systems can support biogas generation, CO₂ recovery and the utilisation of valuable by-products."
+  },
+  {
+   "tag": "p",
+   "text": "The MEGA Advantage"
+  },
+  {
+   "tag": "h2",
+   "text": "Integrated Engineering. One Complete Plant Solution."
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering brings together process technology, in-house engineering, equipment manufacturing and EPC execution to deliver integrated fuel ethanol plants. By coordinating the major process systems and supporting infrastructure, we aim to provide plant solutions aligned with each project's production requirements, operating conditions and technical objectives."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-1-sm.jpg",
+   "text": "Fuel ethanol plant with fermentation house and distillation tower built by MEGA"
+  },
+  {
+   "tag": "h3",
+   "text": "Integrated EPC Execution"
+  },
+  {
+   "tag": "p",
+   "text": "From process engineering and equipment manufacturing to erection and commissioning, MEGA coordinates the key stages of plant delivery under an integrated project scope. This provides customers with a coordinated engineering and execution approach through a single project partner."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-feedstock-sm.jpg",
+   "text": "Fermentation house and distillation tower of a MEGA ethanol plant"
+  },
+  {
+   "tag": "h3",
+   "text": "Feedstock-Based Plant Configuration"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA develops plant configurations around feedstock characteristics, production capacity and required ethanol specifications. This allows process selection and equipment design to reflect the specific requirements of sugar-based and grain-based ethanol production."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-6-sm.jpg",
+   "text": "Distillation tower and process building at a MEGA ethanol plant"
+  },
+  {
+   "tag": "h3",
+   "text": "Energy-Conscious Process Engineering"
+  },
+  {
+   "tag": "p",
+   "text": "Process integration, heat recovery and appropriate equipment selection are considered during plant engineering to optimise energy requirements. Distillation, evaporation and associated thermal systems are evaluated as interconnected processes rather than isolated equipment packages."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-evaporation-3-sm.jpg",
+   "text": "Multiple effect evaporation plant for spent wash built by MEGA"
+  },
+  {
+   "tag": "h3",
+   "text": "Integrated By-Product Management"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA can incorporate supporting systems for spent wash treatment, biogas generation, CO₂ recovery and other relevant process streams. These systems help address effluent management and provide opportunities for by-product recovery and utilisation."
+  },
+  {
+   "tag": "li",
+   "text": "One partner from technology and engineering to manufacturing, erection, commissioning and after-sales service"
+  },
+  {
+   "tag": "li",
+   "text": "2,500+ tonnes per year fabrication capacity in our own works, inspected under a project-specific quality plan"
+  },
+  {
+   "tag": "li",
+   "text": "ISO 9001, ISO 14001 and ISO 45001 certified by TÜV NORD"
+  },
+  {
+   "tag": "li",
+   "text": "Skid-mounted sections available to shorten site work: see modular skids"
+  },
+  {
+   "tag": "p",
+   "text": "Explore the Solution"
+  },
+  {
+   "tag": "h2",
+   "text": "What We Deliver"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering designs, manufactures, erects and commissions complete fuel ethanol and ENA plants, from feedstock preparation to dehydrated ethanol, with the utilities and effluent systems around them."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-2-sm.jpg",
+   "text": "Overview of a MEGA ethanol plant with storage and process sections"
+  },
+  {
+   "tag": "h3",
+   "text": "Feedstock Preparation"
+  },
+  {
+   "tag": "p",
+   "text": "cane juice and molasses handling, grain milling and liquefaction"
+  },
+  {
+   "tag": "p",
+   "text": "Sugar feedstocks are received, weighed, diluted and clarified before fermentation. Grain plants add dry milling, slurry preparation, liquefaction and saccharification to convert starch into fermentable sugars."
+  },
+  {
+   "tag": "p",
+   "text": "Key Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Molasses storage and weighing"
+  },
+  {
+   "tag": "li",
+   "text": "Juice clarification and dilution"
+  },
+  {
+   "tag": "li",
+   "text": "Grain milling and slurry mixing"
+  },
+  {
+   "tag": "li",
+   "text": "Liquefaction and saccharification"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-fermentation-house-sm.jpg",
+   "text": "Aerial view of a fermentation house with four fermenters built by MEGA"
+  },
+  {
+   "tag": "h3",
+   "text": "Fermentation"
+  },
+  {
+   "tag": "p",
+   "text": "continuous and batch fermentation, including high-gravity fermentation"
+  },
+  {
+   "tag": "p",
+   "text": "Yeast converts sugars to ethanol and CO₂ under controlled temperature, pH and residence time. Configuration is selected for the feedstock: batch, continuous or high-gravity fermentation for higher alcohol in wash."
+  },
+  {
+   "tag": "p",
+   "text": "Key Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Yeast propagation vessels"
+  },
+  {
+   "tag": "li",
+   "text": "Fermenters with plate heat exchangers"
+  },
+  {
+   "tag": "li",
+   "text": "Temperature and pH control"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ collection for recovery"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-distillation-main-sm.jpg",
+   "text": "Distillation columns of a MEGA ENA and fuel ethanol plant"
+  },
+  {
+   "tag": "h3",
+   "text": "Distillation"
+  },
+  {
+   "tag": "p",
+   "text": "ENA and rectified spirit distillation, heat-integrated for low steam use"
+  },
+  {
+   "tag": "p",
+   "text": "Fermented wash is stripped of alcohol and concentrated to rectified spirit or Extra Neutral Alcohol. Multi-pressure column arrangements reuse vapour heat between columns to reduce steam demand."
+  },
+  {
+   "tag": "p",
+   "text": "Key Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Analyser and rectifier columns"
+  },
+  {
+   "tag": "li",
+   "text": "Extractive and purification columns"
+  },
+  {
+   "tag": "li",
+   "text": "Reboilers and condensers"
+  },
+  {
+   "tag": "li",
+   "text": "Fusel oil and impurity removal"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-8-sm.jpg",
+   "text": "Distillation and dehydration structure at a MEGA fuel ethanol plant"
+  },
+  {
+   "tag": "h3",
+   "text": "Dehydration"
+  },
+  {
+   "tag": "p",
+   "text": "molecular sieve dehydration to fuel-grade ethanol"
+  },
+  {
+   "tag": "p",
+   "text": "Rectified spirit vapour passes through molecular sieve beds that adsorb water, producing anhydrous ethanol for fuel blending. Beds are regenerated in alternate cycles for continuous operation."
+  },
+  {
+   "tag": "p",
+   "text": "Key Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Twin molecular sieve beds"
+  },
+  {
+   "tag": "li",
+   "text": "Superheater and vaporiser"
+  },
+  {
+   "tag": "li",
+   "text": "Regeneration and recycle system"
+  },
+  {
+   "tag": "li",
+   "text": "Anhydrous ethanol coolers"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-evaporation-1-sm.jpg",
+   "text": "Multiple effect evaporation plant for spent wash treatment"
+  },
+  {
+   "tag": "h3",
+   "text": "Spent Wash Treatment"
+  },
+  {
+   "tag": "p",
+   "text": "biogas, multiple effect evaporation, spray drying and DDGS dryers"
+  },
+  {
+   "tag": "p",
+   "text": "Spent wash is treated to meet zero liquid discharge: biomethanation recovers energy, multiple effect evaporation concentrates the stream and drying turns it into powder or DDGS."
+  },
+  {
+   "tag": "p",
+   "text": "Key Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "MEGA-CSTR biodigesters"
+  },
+  {
+   "tag": "li",
+   "text": "Degasser and multiple effect evaporators"
+  },
+  {
+   "tag": "li",
+   "text": "Vinasse spray dryer"
+  },
+  {
+   "tag": "li",
+   "text": "DDGS dryers for grain plants"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-terna-2-sm.jpg",
+   "text": "Distillery site with storage tanks and utilities built by MEGA"
+  },
+  {
+   "tag": "h3",
+   "text": "By-Products & Utilities"
+  },
+  {
+   "tag": "p",
+   "text": "CO₂ recovery, condensate polishing, cooling and storage"
+  },
+  {
+   "tag": "p",
+   "text": "Supporting systems close the loop: fermentation CO₂ is recovered as a saleable product, process condensate is polished for reuse, and cooling, storage and loading complete the plant."
+  },
+  {
+   "tag": "p",
+   "text": "Key Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Food-grade CO₂ recovery"
+  },
+  {
+   "tag": "li",
+   "text": "Condensate polishing unit"
+  },
+  {
+   "tag": "li",
+   "text": "Cooling towers and chillers"
+  },
+  {
+   "tag": "li",
+   "text": "Ethanol storage and loading"
+  },
+  {
+   "tag": "p",
+   "text": "Proprietary Ethanol Technologies"
+  },
+  {
+   "tag": "h2",
+   "text": "Proprietary Technology"
+  },
+  {
+   "tag": "p",
+   "text": "Our own fermentation, distillation and dehydration technologies (MEGA-Swift, Continuo, Eficiente, Pure+ and PSA) are designed for local feedstock and conditions, so each plant is matched to the raw material and the product the client needs."
+  },
+  {
+   "tag": "p",
+   "text": "Fermentation"
+  },
+  {
+   "tag": "h3",
+   "text": "MEGA-Swift"
+  },
+  {
+   "tag": "dt",
+   "text": "What It Is"
+  },
+  {
+   "tag": "dd",
+   "text": "Batch fermentation technology with controlled yeast propagation and fermenter cooling."
+  },
+  {
+   "tag": "dt",
+   "text": "Where It Is Used"
+  },
+  {
+   "tag": "dd",
+   "text": "Fermentation section, for molasses, cane juice and grain mash."
+  },
+  {
+   "tag": "dt",
+   "text": "Technical Purpose"
+  },
+  {
+   "tag": "dd",
+   "text": "Converts sugars to ethanol at stable temperature and pH, supporting high-gravity operation."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefits"
+  },
+  {
+   "tag": "dd",
+   "text": "Higher alcohol in wash, shorter cycle times and less wash volume to distil."
+  },
+  {
+   "tag": "p",
+   "text": "Fermentation"
+  },
+  {
+   "tag": "h3",
+   "text": "Continuo"
+  },
+  {
+   "tag": "dt",
+   "text": "What It Is"
+  },
+  {
+   "tag": "dd",
+   "text": "Continuous fermentation technology with cascaded fermenters and steady feed."
+  },
+  {
+   "tag": "dt",
+   "text": "Where It Is Used"
+  },
+  {
+   "tag": "dd",
+   "text": "Fermentation section of large-capacity plants."
+  },
+  {
+   "tag": "dt",
+   "text": "Technical Purpose"
+  },
+  {
+   "tag": "dd",
+   "text": "Keeps yeast activity and wash quality steady for uninterrupted distillation."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefits"
+  },
+  {
+   "tag": "dd",
+   "text": "Consistent output, smaller vessel volume per litre and easier automation."
+  },
+  {
+   "tag": "p",
+   "text": "Distillation"
+  },
+  {
+   "tag": "h3",
+   "text": "Eficiente"
+  },
+  {
+   "tag": "dt",
+   "text": "What It Is"
+  },
+  {
+   "tag": "dd",
+   "text": "Energy-efficient, heat-integrated multi-pressure distillation technology."
+  },
+  {
+   "tag": "dt",
+   "text": "Where It Is Used"
+  },
+  {
+   "tag": "dd",
+   "text": "Distillation section, between fermentation and dehydration."
+  },
+  {
+   "tag": "dt",
+   "text": "Technical Purpose"
+  },
+  {
+   "tag": "dd",
+   "text": "Recovers ethanol from wash while reusing vapour heat between columns."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefits"
+  },
+  {
+   "tag": "dd",
+   "text": "Lower steam consumption per litre of alcohol and lower operating cost."
+  },
+  {
+   "tag": "p",
+   "text": "Purification"
+  },
+  {
+   "tag": "h3",
+   "text": "Pure+"
+  },
+  {
+   "tag": "dt",
+   "text": "What It Is"
+  },
+  {
+   "tag": "dd",
+   "text": "Purification distillation for Extra Neutral Alcohol and rectified spirit."
+  },
+  {
+   "tag": "dt",
+   "text": "Where It Is Used"
+  },
+  {
+   "tag": "dd",
+   "text": "Purification columns after the rectifier."
+  },
+  {
+   "tag": "dt",
+   "text": "Technical Purpose"
+  },
+  {
+   "tag": "dd",
+   "text": "Removes aldehydes, esters, methanol and fusel oils to meet ENA quality."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefits"
+  },
+  {
+   "tag": "dd",
+   "text": "High-purity, potable-grade alcohol with consistent organoleptic quality."
+  },
+  {
+   "tag": "p",
+   "text": "Dehydration"
+  },
+  {
+   "tag": "h3",
+   "text": "PSA"
+  },
+  {
+   "tag": "dt",
+   "text": "What It Is"
+  },
+  {
+   "tag": "dd",
+   "text": "Pressure swing adsorption with molecular sieve beds."
+  },
+  {
+   "tag": "dt",
+   "text": "Where It Is Used"
+  },
+  {
+   "tag": "dd",
+   "text": "Dehydration section, producing anhydrous ethanol."
+  },
+  {
+   "tag": "dt",
+   "text": "Technical Purpose"
+  },
+  {
+   "tag": "dd",
+   "text": "Removes the final water from rectified spirit vapour to reach fuel-grade ethanol."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefits"
+  },
+  {
+   "tag": "dd",
+   "text": "Continuous dehydration with automatic bed regeneration and no entrainer chemicals."
+  },
+  {
+   "tag": "p",
+   "text": "Project References"
+  },
+  {
+   "tag": "p",
+   "text": "5–300 KLPD"
+  },
+  {
+   "tag": "h2",
+   "text": "Proven from 5 KLPD to 300 KLPD"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA distilleries run on cane juice, molasses and grain in India, Africa, the Americas and Asia, including repeat orders from existing clients. View our project references →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-vmc-night-sm.jpg",
+   "text": "Victoria Milling Corporation, Philippines · 125 KLPD bioethanol plant on C molasses · repeat order"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Victoria Milling Corporation, Philippines125 KLPD bioethanol plant on C molasses · repeat order"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-terna-1-sm.jpg",
+   "text": "Terna Sugar, India · 80 KLPD ENA plant with distillation, evaporation and biogas"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Terna Sugar, India80 KLPD ENA plant with distillation, evaporation and biogas"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-vmc-fermentation-sm.jpg",
+   "text": "Victoria Milling Corporation, Philippines · Fermentation section"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Victoria Milling Corporation, PhilippinesFermentation section"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-uganda-distillation-sm.jpg",
+   "text": "Victoria Sugar Ltd, Uganda · 30 KLPD molasses distillery with ENA distillation, dehydration, biogas and evaporation · repeat order"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Victoria Sugar Ltd, Uganda30 KLPD molasses distillery with ENA distillation, dehydration, biogas and evaporation · repeat order"
+  },
+  {
+   "tag": "th",
+   "text": "Capacity"
+  },
+  {
+   "tag": "th",
+   "text": "Location"
+  },
+  {
+   "tag": "th",
+   "text": "Feedstock and MEGA Scope"
+  },
+  {
+   "tag": "td",
+   "text": "300 KLPD"
+  },
+  {
+   "tag": "td",
+   "text": "India, under execution"
+  },
+  {
+   "tag": "td",
+   "text": "Cane juice and C molasses: fermentation, distillation, dehydration, evaporation and CPU"
+  },
+  {
+   "tag": "td",
+   "text": "250 KLPD"
+  },
+  {
+   "tag": "td",
+   "text": "India, repeat order"
+  },
+  {
+   "tag": "td",
+   "text": "Cane juice and molasses: fermentation, distillation and dehydration"
+  },
+  {
+   "tag": "td",
+   "text": "150 KLPD"
+  },
+  {
+   "tag": "td",
+   "text": "Tanzania, under execution"
+  },
+  {
+   "tag": "td",
+   "text": "Molasses and corn: grain plant, ENA distillation, dehydration and DDGS dryers"
+  },
+  {
+   "tag": "td",
+   "text": "125 KLPD"
+  },
+  {
+   "tag": "td",
+   "text": "Philippines, repeat order"
+  },
+  {
+   "tag": "td",
+   "text": "C molasses: fermentation, distillation and dehydration"
+  },
+  {
+   "tag": "td",
+   "text": "110 KLPD"
+  },
+  {
+   "tag": "td",
+   "text": "Ecuador"
+  },
+  {
+   "tag": "td",
+   "text": "C molasses: fermentation, distillation, dehydration and storage"
+  },
+  {
+   "tag": "td",
+   "text": "100 KLPD"
+  },
+  {
+   "tag": "td",
+   "text": "India"
+  },
+  {
+   "tag": "td",
+   "text": "Corn and rice: grain milling, liquefaction, distillation, dehydration and DDGS dryer"
+  },
+  {
+   "tag": "p",
+   "text": "View All Projects →"
+  },
+  {
+   "tag": "p",
+   "text": "Project Gallery"
+  },
+  {
+   "tag": "h2",
+   "text": "Fuel Ethanol Plants Built by MEGA"
+  },
+  {
+   "tag": "p",
+   "text": "Distillation, fermentation and evaporation sections from MEGA fuel ethanol and ENA projects."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-distillation-1-sm.jpg",
+   "text": "Distillation section"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Distillation section"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-9-sm.jpg",
+   "text": "Fermentation house and distillation tower"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Fermentation house and distillation tower"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-distillation-3-sm.jpg",
+   "text": "Distillation columns"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Distillation columns"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-4-sm.jpg",
+   "text": "Plant overview"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Plant overview"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-distillation-2-sm.jpg",
+   "text": "Distillation and dehydration structure"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Distillation and dehydration structure"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-10-sm.jpg",
+   "text": "Fermentation and distillation sections"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Fermentation and distillation sections"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-distillation-4-sm.jpg",
+   "text": "Columns and spirit receivers"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Columns and spirit receivers"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-fe-hero-sm.jpg",
+   "text": "Distillation tower"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Distillation tower"
+  },
+  {
+   "tag": "p",
+   "text": "How We Deliver a Fuel Ethanol Plant"
+  },
+  {
+   "tag": "h2",
+   "text": "From Design to Rated Output"
+  },
+  {
+   "tag": "li",
+   "text": "1Process Design & EngineeringMass and energy balances, PFDs, P&IDs, equipment sizing and 3D plant layout for your feedstock and capacity."
+  },
+  {
+   "tag": "li",
+   "text": "2Manufacturing & ProcurementColumns, vessels, heat exchangers and skids fabricated in our Pune works; bought-out items sourced and inspected."
+  },
+  {
+   "tag": "li",
+   "text": "3Construction & ErectionCivil interfaces, structural erection, piping, electrical and instrumentation under MEGA site supervision."
+  },
+  {
+   "tag": "li",
+   "text": "4Testing & CommissioningWater trials, start-up, performance runs and operator training until the plant reaches rated output."
+  },
+  {
+   "tag": "li",
+   "text": "5Handover & After-SalesDocumentation, spares, remote and on-site support, upgrades and capacity expansions."
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "Cane juice, B and C molasses, and grains such as corn, rice and wheat. Plants can also be designed to run on more than one feedstock."
+  },
+  {
+   "tag": "p",
+   "text": "Distilleries from 5 KLPD to 300 KLPD. See our project references for plants delivered and under execution."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. We supply biogas, evaporation, spray drying and condensate polishing for zero liquid discharge, and CO₂ recovery plants for fermentation gas."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. A plant can be configured with purification columns for Extra Neutral Alcohol and a molecular sieve dehydration unit for fuel ethanol, so production can be switched between products as the market requires."
+  },
+  {
+   "tag": "p",
+   "text": "Sugar-based plants need molasses or juice handling and clarification, while grain plants add milling, liquefaction and saccharification, plus DDGS drying for the by-product. Fermentation, distillation and utilities are then sized for the chosen feedstock and capacity."
+  },
+  {
+   "tag": "p",
+   "text": "Molecular sieve dehydration using pressure swing adsorption. Twin beds remove the final water from rectified spirit vapour and regenerate in alternate cycles, producing anhydrous ethanol for fuel blending."
+  },
+  {
+   "tag": "p",
+   "text": "Scope can cover process technology, basic and detailed engineering, equipment manufacturing, procurement, erection supervision, commissioning, operator training and after-sales support, or any agreed part of these."
+  },
+  {
+   "tag": "h2",
+   "text": "Planning a Fuel Ethanol Plant?"
+  },
+  {
+   "tag": "p",
+   "text": "Share your feedstock, required production capacity and project objectives with our engineering team. Let's discuss the right plant configuration for your requirements."
+  }
+ ],
+ "craft-brewery-plants": [
+  {
+   "tag": "p",
+   "text": "MEGA Engineering designs, manufactures and supplies brewery plants and equipment for a range of brewing applications, from compact microbrewery installations to larger commercial brewery facilities. Our solutions are configured around production capacity, available space, brewing requirements and equipment specifications, with a focus on practical plant layouts and reliable equipment construction."
+  },
+  {
+   "tag": "p",
+   "text": "Talk to Our Engineers →"
+  },
+  {
+   "tag": "p",
+   "text": "Engineering for Brewing Operations"
+  },
+  {
+   "tag": "h2",
+   "text": "Every Detail Matters in Brewery Design"
+  },
+  {
+   "tag": "p",
+   "text": "A brewery requires more than a collection of vessels and equipment. Its performance depends on how effectively the brewing process, equipment configuration and supporting utilities work together. From malt handling and wort production to fermentation, maturation and cleaning, each stage must be considered when designing a brewery around its production capacity, beer styles and operating requirements. Careful coordination of process equipment, production capacity, utilities and plant layout forms the foundation of an efficient and well-organised brewery operation."
+  },
+  {
+   "tag": "li",
+   "text": "01Brewing Capacity and Production RequirementsBrewery design begins with the required production volume, batch size and brewing frequency. These factors influence the sizing and number of brewhouse vessels, fermentation tanks and maturation tanks, as well as the overall plant configuration. Allowance for future production expansion may also be considered during the initial design."
+  },
+  {
+   "tag": "li",
+   "text": "02Brewhouse Process and Equipment DesignThe brewhouse converts malt and other brewing ingredients into wort, the liquid that is fermented to produce beer. Mashing supports the conversion of grain starches into fermentable sugars, while lautering separates the liquid wort from spent grains. Wort boiling, hop addition and subsequent clarification are further stages that require appropriately designed process vessels and equipment."
+  },
+  {
+   "tag": "li",
+   "text": "03Fermentation and Maturation RequirementsAfter wort is clarified and cooled to the required pitching temperature, yeast is added to initiate fermentation. During this stage, yeast converts fermentable sugars into alcohol and carbon dioxide. Fermentation vessel capacity, temperature control and the time required for fermentation and maturation must be considered when determining the brewery's tank configuration and production schedule."
+  },
+  {
+   "tag": "li",
+   "text": "04Utilities and Temperature ControlBrewing operations require appropriately sized utility systems to support heating, cooling and equipment operation. Hot water and steam may be required for brewing processes and cleaning, while cooling systems help control wort and fermentation temperatures. Utility requirements depend on the plant configuration, production schedule and brewing process."
+  },
+  {
+   "tag": "li",
+   "text": "05Hygiene, Cleaning and Plant LayoutBrewery equipment and product-contact surfaces require appropriate cleaning and sanitation to maintain hygienic production conditions. Equipment arrangement should also consider process flow, operator access, maintenance requirements, pipe routing and the available installation space. Cleaning-in-place (CIP) systems may be incorporated depending on the brewery's equipment and operating requirements."
+  },
+  {
+   "tag": "p",
+   "text": "The MEGA Advantage"
+  },
+  {
+   "tag": "h2",
+   "text": "Brewery Solutions Designed Around Your Requirements"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering manufactures and supplies brewery equipment and plant solutions for microbreweries, pub breweries and larger commercial brewing operations. Each configuration can be considered in relation to the intended production capacity, available installation space and customer's equipment requirements."
+  },
+  {
+   "tag": "li",
+   "text": "01Brewery Configurations for Different OperationsFrom compact microbrewery installations to larger commercial brewery facilities, MEGA offers brewery plant and equipment solutions for different operating formats. The configuration can be considered around the intended brewing capacity and the requirements of the establishment."
+  },
+  {
+   "tag": "li",
+   "text": "02Layouts Planned Around Available SpaceBrewery layouts can be developed with consideration for the available installation area, equipment selection and movement between process stages. This is particularly relevant for microbreweries planned within existing restaurants, pubs, hotels or other hospitality premises."
+  },
+  {
+   "tag": "li",
+   "text": "03Brewery Equipment Manufacturing and SupplyMEGA manufactures and supplies brewery equipment, including brewery tanks designed for brewing applications. Equipment selection and specifications are established in line with the proposed plant configuration and the customer's process requirements."
+  },
+  {
+   "tag": "li",
+   "text": "04Equipment Scope Defined Around Your RequirementsBrewery projects can involve different combinations of process equipment and supporting items. Defining the required supply scope at the outset helps establish which equipment is included, which items are customer-supplied and what falls outside MEGA's scope."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/brewery-tanks-sm.jpg",
+   "text": "Brewery fermentation and conditioning tanks by MEGA Engineering"
+  },
+  {
+   "tag": "p",
+   "text": "Brewery Equipment & Systems"
+  },
+  {
+   "tag": "h2",
+   "text": "Explore Our Brewery Systems and Equipment"
+  },
+  {
+   "tag": "p",
+   "text": "Explore the key equipment used across the brewing process, from wort preparation and cooling to fermentation and beer conditioning. Each equipment category serves a specific function in the brewery and contributes to the overall production process."
+  },
+  {
+   "tag": "li",
+   "text": "01Brewhouse Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "02Wort Cooling and Transfer Systems"
+  },
+  {
+   "tag": "li",
+   "text": "03Fermentation Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "04Beer Conditioning Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "05Cleaning and Supporting Systems"
+  },
+  {
+   "tag": "h3",
+   "text": "Brewhouse Equipment"
+  },
+  {
+   "tag": "p",
+   "text": "The hot side of the brewery, where malt becomes wort: mashing, lautering, wort boiling with hop additions and whirlpool clarification."
+  },
+  {
+   "tag": "h3",
+   "text": "Wort Cooling and Transfer Systems"
+  },
+  {
+   "tag": "p",
+   "text": "Cooling the hot wort to pitching temperature and transferring it to the fermentation vessels, typically through a heat exchanger and transfer piping."
+  },
+  {
+   "tag": "h3",
+   "text": "Fermentation Equipment"
+  },
+  {
+   "tag": "p",
+   "text": "Fermentation vessels where yeast turns wort sugars into alcohol and carbon dioxide under controlled temperature."
+  },
+  {
+   "tag": "h3",
+   "text": "Beer Conditioning Equipment"
+  },
+  {
+   "tag": "p",
+   "text": "Vessels for maturation, conditioning and holding the beer before packaging or serving."
+  },
+  {
+   "tag": "h3",
+   "text": "Cleaning and Supporting Systems"
+  },
+  {
+   "tag": "p",
+   "text": "Supporting systems such as cleaning-in-place, hot water, cooling and utilities that keep the brewery hygienic and running."
+  },
+  {
+   "tag": "p",
+   "text": "Brewery Engineering & Process Design"
+  },
+  {
+   "tag": "h2",
+   "text": "Integrated Engineering for Brewery Operations"
+  },
+  {
+   "tag": "p",
+   "text": "Every brewery has specific production, space and operational requirements. MEGA Engineering considers these factors when developing brewery equipment configurations and plant layouts, aligning equipment selection and system integration with the intended brewing capacity and project scope."
+  },
+  {
+   "tag": "li",
+   "text": "1Brewery Plant ConfigurationDeveloping equipment configurations based on required brewing capacity, batch size, production frequency and the intended brewery operation. The layout considers equipment positioning, process flow and available installation space."
+  },
+  {
+   "tag": "li",
+   "text": "2Process Equipment EngineeringEngineering brewery vessels and associated equipment to suit their intended process functions, operating conditions and capacity requirements. Equipment selection and specifications are considered as part of the overall brewery configuration."
+  },
+  {
+   "tag": "li",
+   "text": "3Equipment Integration and PipingCoordinating equipment connections, product transfer routes and supporting piping arrangements to establish a functional brewery installation. System interfaces are considered to support the intended sequence of brewing operations."
+  },
+  {
+   "tag": "li",
+   "text": "4Equipment ManufacturingManufacturing brewery equipment according to approved designs and project specifications, with consideration for material selection, fabrication requirements, equipment dimensions and intended operating conditions."
+  },
+  {
+   "tag": "li",
+   "text": "5Installation and Project CoordinationCoordinating equipment placement, installation interfaces and project requirements to support the implementation of the brewery plant in accordance with the agreed project scope."
+  },
+  {
+   "tag": "p",
+   "text": "Brewery Plant Configurations"
+  },
+  {
+   "tag": "h2",
+   "text": "Brewery Solutions for Different Brewing Operations"
+  },
+  {
+   "tag": "p",
+   "text": "Brewery requirements vary according to production capacity, business model, available space and intended operation. MEGA Engineering develops brewery equipment configurations to address different installation requirements, from compact microbreweries to larger commercial brewing facilities."
+  },
+  {
+   "tag": "li",
+   "text": "01MicrobreweriesCompact brewery installations designed for smaller production volumes, with equipment configurations planned around available space, batch requirements and operational needs."
+  },
+  {
+   "tag": "li",
+   "text": "02BrewpubsBrewery installations integrated with hospitality and food-service establishments, where equipment arrangement and production capacity must align with the available premises and business operation."
+  },
+  {
+   "tag": "li",
+   "text": "03Hotel and Hospitality BreweriesBrewery configurations for hotels, resorts and hospitality venues looking to incorporate on-site beer production, subject to available space and production requirements."
+  },
+  {
+   "tag": "li",
+   "text": "04Commercial Brewery InstallationsLarger brewery configurations planned around higher production requirements, equipment capacity, process flow and the operational needs of the facility."
+  },
+  {
+   "tag": "p",
+   "text": "Our Brewery Project Experience"
+  },
+  {
+   "tag": "h2",
+   "text": "Experience Behind Every Brewery Installation"
+  },
+  {
+   "tag": "p",
+   "text": "Every brewery project brings its own production objectives, site conditions and equipment requirements. MEGA Engineering applies its engineering and manufacturing experience to develop brewery equipment and plant configurations suited to the needs of each installation."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/mega-workshop-talegaon-sm.jpg",
+   "text": "MEGA Engineering fabrication works at Talegaon, Pune"
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering offers brewery equipment and plant solutions for applications such as microbreweries, brewpubs and commercial brewing operations. The equipment configuration is considered according to the required production capacity, available installation space and project requirements."
+  },
+  {
+   "tag": "p",
+   "text": "MEGA's brewery offering can be discussed in terms of complete plant configurations and individual equipment requirements. The final scope depends on the project specifications and the equipment required. Please confirm the scope of supply with our engineering team."
+  },
+  {
+   "tag": "p",
+   "text": "Brewery equipment configurations and layouts can be developed around project-specific requirements, including production capacity, available floor space, equipment arrangement and operational needs. The feasibility of each configuration is subject to technical assessment."
+  },
+  {
+   "tag": "p",
+   "text": "The space requirement depends on the brewery's production capacity, equipment configuration, tank arrangement and supporting facilities. Share your available floor area with our team for an initial assessment."
+  },
+  {
+   "tag": "p",
+   "text": "The scope of supply is defined for each project according to the plant configuration and the equipment required. Items that are supplied by MEGA, supplied by the customer or outside the project scope are agreed at the proposal stage."
+  },
+  {
+   "tag": "p",
+   "text": "Installation and commissioning requirements can be considered as part of the project scope. The specific services provided depend on the agreed supply and execution arrangement. Please confirm the extent of site installation and commissioning support with MEGA."
+  },
+  {
+   "tag": "p",
+   "text": "To start a technical discussion, share your intended beer production capacity, preferred brewery type, available installation space, brewing requirements and project location. This information helps MEGA assess the equipment configuration and project scope."
+  },
+  {
+   "tag": "p",
+   "text": "Start Your Brewery Project"
+  },
+  {
+   "tag": "h2",
+   "text": "Planning a Brewery Project?"
+  },
+  {
+   "tag": "p",
+   "text": "Whether you are planning a new microbrewery, expanding an existing brewing facility or evaluating brewery equipment requirements, connect with MEGA Engineering to discuss your project. Share your production objectives, available space and technical requirements with our team to explore a suitable brewery configuration."
+  }
+ ],
+ "co2-recovery-plants": [
+  {
+   "tag": "h1",
+   "text": "CO₂ Recovery Plants"
+  },
+  {
+   "tag": "p",
+   "text": "Recover, purify and liquefy fermentation CO₂ for reuse or commercial applications."
+  },
+  {
+   "tag": "p",
+   "text": "CO₂ Recovery and Utilisation"
+  },
+  {
+   "tag": "h2",
+   "text": "From Fermentation By-Product to Valuable Resource"
+  },
+  {
+   "tag": "p",
+   "text": "Fermentation generates significant quantities of carbon dioxide during alcohol production. Rather than releasing this CO₂ directly into the atmosphere, distilleries and breweries can recover and process it for productive use."
+  },
+  {
+   "tag": "p",
+   "text": "MEGA CO₂ recovery plants capture fermentation CO₂, remove impurities, purify and liquefy the gas to produce liquid CO₂ for suitable beverage, food-processing and industrial applications. The recovered CO₂ can be utilised within the facility or supplied to external customers, depending on the plant's production capacity and intended application."
+  },
+  {
+   "tag": "p",
+   "text": "CO₂ sources: distillery and fuel ethanol fermentation; brewery fermentation."
+  },
+  {
+   "tag": "h3",
+   "text": "Value Recovery from Fermentation"
+  },
+  {
+   "tag": "p",
+   "text": "Convert a fermentation by-product into a usable product with potential commercial value."
+  },
+  {
+   "tag": "h3",
+   "text": "CO₂ Reuse and Utilisation"
+  },
+  {
+   "tag": "p",
+   "text": "Recover CO₂ for suitable on-site applications, helping reduce dependence on externally purchased CO₂."
+  },
+  {
+   "tag": "h3",
+   "text": "Improved Resource Utilisation"
+  },
+  {
+   "tag": "p",
+   "text": "Make productive use of fermentation CO₂ that would otherwise be released, supporting more efficient resource utilisation."
+  },
+  {
+   "tag": "h3",
+   "text": "Commercial CO₂ Production"
+  },
+  {
+   "tag": "p",
+   "text": "Produce liquid CO₂ for suitable external markets, subject to product quality, storage and distribution requirements."
+  },
+  {
+   "tag": "p",
+   "text": "The Recovery Process"
+  },
+  {
+   "tag": "h2",
+   "text": "How It Works"
+  },
+  {
+   "tag": "p",
+   "text": "CO₂ recovery process at a glance"
+  },
+  {
+   "tag": "li",
+   "text": "Foam SeparationRaw fermentation gas passes through a foam separator, which removes entrained foam and liquid droplets before the gas enters the recovery system."
+  },
+  {
+   "tag": "li",
+   "text": "Gas HoldingThe separated gas is collected in a gas holder or gas balloon. This provides temporary buffering and helps balance variations in gas flow from the fermentation process."
+  },
+  {
+   "tag": "li",
+   "text": "Gas WashingThe gas passes through a washing system to remove water-soluble impurities, including entrained alcohol and other contaminants, before further processing."
+  },
+  {
+   "tag": "li",
+   "text": "Gas CompressionThe washed CO₂ is compressed to the required operating pressure for downstream purification and liquefaction. Cooling and condensate separation may also be incorporated into this stage."
+  },
+  {
+   "tag": "li",
+   "text": "Purification and DeodorisingThe compressed gas passes through purification equipment to remove residual impurities and odour-causing compounds. MEGA's configuration uses potassium permanganate (KMnO₄) treatment and activated carbon purification."
+  },
+  {
+   "tag": "li",
+   "text": "Gas DryingA dehydration system removes residual moisture from the purified CO₂. This prepares the gas for low-temperature processing and helps prevent moisture-related operational problems."
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ LiquefactionThe dried CO₂ is cooled using an ammonia-based refrigeration system until it condenses into liquid form. Non-condensable gases, such as oxygen and nitrogen, are separated from the liquefied CO₂."
+  },
+  {
+   "tag": "li",
+   "text": "Final Purification and StorageThe liquid CO₂ passes through a stripping stage for further removal of residual non-condensable impurities. The finished product is then transferred to suitable storage tanks for subsequent dispatch or utilisation."
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-08.jpg",
+   "text": "CO₂ recovery plant purification train with stainless steel scrubbers and purifier vessels, built by MEGA Engineering"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Purification section: scrubbers, purifiers and dryers producing food-grade CO₂."
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-09.jpg",
+   "text": "CO₂ compressors and refrigeration compressor with control panels in a CO₂ recovery plant by MEGA Engineering"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Compression and refrigeration section, where purified gas is compressed and liquefied."
+  },
+  {
+   "tag": "p",
+   "text": "Technical Specifications"
+  },
+  {
+   "tag": "h2",
+   "text": "CO₂ Recovery Plant Specifications"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA CO₂ recovery plants are configured around the fermentation gas characteristics, required CO₂ production capacity and intended product quality. The following specifications outline the principal design and equipment features, with final parameters established according to individual project requirements."
+  },
+  {
+   "tag": "th",
+   "text": "Product Quality"
+  },
+  {
+   "tag": "td",
+   "text": "Food and beverage-grade liquid CO₂, subject to applicable product quality requirements"
+  },
+  {
+   "tag": "th",
+   "text": "Material of Construction"
+  },
+  {
+   "tag": "td",
+   "text": "SS 304; SS 316 available on request"
+  },
+  {
+   "tag": "th",
+   "text": "Refrigeration System"
+  },
+  {
+   "tag": "td",
+   "text": "Ammonia (NH₃)-based refrigeration"
+  },
+  {
+   "tag": "th",
+   "text": "Automation and Control"
+  },
+  {
+   "tag": "td",
+   "text": "PLC-based automatic control, with SCADA or touchscreen monitoring, depending on configuration"
+  },
+  {
+   "tag": "th",
+   "text": "Instrumentation"
+  },
+  {
+   "tag": "td",
+   "text": "Flow measurement, process monitoring and data logging"
+  },
+  {
+   "tag": "th",
+   "text": "Plant Construction"
+  },
+  {
+   "tag": "td",
+   "text": "Skid-mounted modular construction, subject to plant capacity and project layout"
+  },
+  {
+   "tag": "p",
+   "text": "CO₂ Recovery Equipment"
+  },
+  {
+   "tag": "h2",
+   "text": "Major Equipment in a CO₂ Recovery Plant"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA CO₂ recovery plants integrate specialised equipment for gas treatment, purification, dehydration, compression, liquefaction and liquid CO₂ storage. Each equipment package is selected and configured to support the required plant capacity and product quality."
+  },
+  {
+   "tag": "h3",
+   "text": "Gas Pretreatment Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Foam separators and moisture traps"
+  },
+  {
+   "tag": "li",
+   "text": "Gas washers"
+  },
+  {
+   "tag": "li",
+   "text": "KMnO₄ scrubbers"
+  },
+  {
+   "tag": "li",
+   "text": "NOₓ treatment tower"
+  },
+  {
+   "tag": "h3",
+   "text": "CO₂ Purification and Drying Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Deodorisers"
+  },
+  {
+   "tag": "li",
+   "text": "Activated carbon purifiers"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ dehydrators"
+  },
+  {
+   "tag": "h3",
+   "text": "Compression and Liquefaction Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ compressors"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ liquefier"
+  },
+  {
+   "tag": "li",
+   "text": "Ammonia evaporative condensers"
+  },
+  {
+   "tag": "h3",
+   "text": "Final Purification and Storage Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ strippers"
+  },
+  {
+   "tag": "li",
+   "text": "Refrigerated CO₂ pressure vessels"
+  },
+  {
+   "tag": "li",
+   "text": "Liquid CO₂ storage tanks"
+  },
+  {
+   "tag": "h2",
+   "text": "Why MEGA for CO₂ Recovery"
+  },
+  {
+   "tag": "h3",
+   "text": "Built by a Distillery Specialist"
+  },
+  {
+   "tag": "p",
+   "text": "We design fermentation plants too, so the CO₂ plant is matched to your fermentation process from day one."
+  },
+  {
+   "tag": "h3",
+   "text": "In-House Manufacturing"
+  },
+  {
+   "tag": "p",
+   "text": "Vessels, piping and skids are fabricated in our own works and inspected under a project-specific quality plan."
+  },
+  {
+   "tag": "h3",
+   "text": "Skid-Mounted Delivery"
+  },
+  {
+   "tag": "p",
+   "text": "Shorter installation time and less site work. See modular skids"
+  },
+  {
+   "tag": "h3",
+   "text": "Certified Quality"
+  },
+  {
+   "tag": "p",
+   "text": "ISO 9001, 14001 and 45001 by TÜV NORD, with third-party inspection on request."
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "Yes. The plant connects to your existing fermenters, and we size it to your fermentation CO₂ output."
+  },
+  {
+   "tag": "p",
+   "text": "Food-grade CO₂, suitable for beverage carbonation and food applications."
+  },
+  {
+   "tag": "p",
+   "text": "This depends on your fermentation capacity and feedstock. Send us your production data and we will calculate the recoverable CO₂ for your plant."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. It runs fully automatically under PLC control with SCADA monitoring and data logging."
+  },
+  {
+   "tag": "h2",
+   "text": "Recover Your CO₂. Recover Value."
+  },
+  {
+   "tag": "p",
+   "text": "Tell us your fermentation capacity, and our engineers will estimate the CO₂ you can recover."
+  }
+ ],
+ "cbg-technology-partnership-oekobit": [
+  {
+   "tag": "p",
+   "text": "Technology Partnership · CBG & Biomethane"
+  },
+  {
+   "tag": "h1",
+   "text": "Compressed Biogas Plants. German Technology, Delivered by MEGA."
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering and OEKOBIT, Germany, have signed a technology partnership agreement to develop turnkey compressed biogas (CBG) projects for India, South East Asia and Africa, from feedstock assessment to commissioning and long-term support."
+  },
+  {
+   "tag": "a",
+   "text": "Download Brochure (PDF) ↓",
+   "href": "/media/brochures/MEGA-OEKOBIT-CBG-Partnership-Brochure.pdf"
+  },
+  {
+   "tag": "p",
+   "text": "Markets: IndiaSouth East AsiaAfrica"
+  },
+  {
+   "tag": "dt",
+   "text": "280+"
+  },
+  {
+   "tag": "dd",
+   "text": "OEKOBIT biogas & biomethane projects"
+  },
+  {
+   "tag": "dt",
+   "text": "100+"
+  },
+  {
+   "tag": "dd",
+   "text": "MEGA projects in 15+ countries"
+  },
+  {
+   "tag": "dt",
+   "text": "≥ 97%"
+  },
+  {
+   "tag": "dd",
+   "text": "Methane in product CBG"
+  },
+  {
+   "tag": "dt",
+   "text": "97–98%"
+  },
+  {
+   "tag": "dd",
+   "text": "Methane recovery"
+  },
+  {
+   "tag": "p",
+   "text": "The Partnership"
+  },
+  {
+   "tag": "h2",
+   "text": "One Proven Technology. One Accountable EPC Partner."
+  },
+  {
+   "tag": "p",
+   "text": "OEKOBIT licenses its biogas plant technology and supports process design; MEGA engineers, procures, builds, commissions and supports the plant on site."
+  },
+  {
+   "tag": "p",
+   "text": "Licensor & Technology Partner"
+  },
+  {
+   "tag": "h3",
+   "text": "OEKOBIT, Germany"
+  },
+  {
+   "tag": "p",
+   "text": "German biogas engineering: substrate-flexible biogas and biomethane plant technology, process design and know-how."
+  },
+  {
+   "tag": "li",
+   "text": "Technology licence and process know-how"
+  },
+  {
+   "tag": "li",
+   "text": "Digestion concept matched to the feedstock"
+  },
+  {
+   "tag": "li",
+   "text": "Process design and key plant technology"
+  },
+  {
+   "tag": "li",
+   "text": "Technical support across the project"
+  },
+  {
+   "tag": "p",
+   "text": "OEKOBIT reports more than 280 biogas and biomethane projects worldwide."
+  },
+  {
+   "tag": "p",
+   "text": "EPC, Commissioning & After-Sales"
+  },
+  {
+   "tag": "h3",
+   "text": "MEGA Engineering, India"
+  },
+  {
+   "tag": "p",
+   "text": "Delivery on the ground: engineering, procurement, in-house manufacturing, construction, commissioning, operator training and long-term support."
+  },
+  {
+   "tag": "li",
+   "text": "Detailed engineering and local code compliance"
+  },
+  {
+   "tag": "li",
+   "text": "Procurement and in-house equipment manufacturing"
+  },
+  {
+   "tag": "li",
+   "text": "Civil, erection, piping and E&I execution"
+  },
+  {
+   "tag": "li",
+   "text": "Commissioning, operator training and after-sales support"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA has delivered 100+ projects in 15+ countries since 2010."
+  },
+  {
+   "tag": "h3",
+   "text": "Who Does What, from Concept to Operation"
+  },
+  {
+   "tag": "li",
+   "text": "Technology licenceProcess conceptOEKOBIT"
+  },
+  {
+   "tag": "li",
+   "text": "Process designDigestion & key systemsOEKOBIT"
+  },
+  {
+   "tag": "li",
+   "text": "Basic engineeringJoint reviewJoint"
+  },
+  {
+   "tag": "li",
+   "text": "Detailed engineeringAll disciplinesMEGA Engineering"
+  },
+  {
+   "tag": "li",
+   "text": "Procurement & fabricationPune worksMEGA Engineering"
+  },
+  {
+   "tag": "li",
+   "text": "Construction & commissioningSite executionMEGA Engineering"
+  },
+  {
+   "tag": "li",
+   "text": "After-salesSpares, serviceMEGA Engineering"
+  },
+  {
+   "tag": "h3",
+   "text": "Proven European Technology"
+  },
+  {
+   "tag": "p",
+   "text": "Plant concepts and components refined on OEKOBIT plants in Germany, France and Belgium."
+  },
+  {
+   "tag": "h3",
+   "text": "Local Execution, Local Cost"
+  },
+  {
+   "tag": "p",
+   "text": "Engineering, fabrication and site teams based in India, with experience across Asia and Africa."
+  },
+  {
+   "tag": "h3",
+   "text": "Single Point of Contact"
+  },
+  {
+   "tag": "p",
+   "text": "One MEGA project manager from order to handover, with OEKOBIT technology support behind the team."
+  },
+  {
+   "tag": "p",
+   "text": "The Plant"
+  },
+  {
+   "tag": "h2",
+   "text": "From Organic Waste to Compressed Biogas"
+  },
+  {
+   "tag": "li",
+   "text": "Feedstock reception & preparationSolids feeders, shredders and liquid feeding; contaminant removal and hygienisation where the waste stream needs it."
+  },
+  {
+   "tag": "li",
+   "text": "Anaerobic digestionInsulated digesters with heating circuits and agitators chosen for the substrate, running under continuous process control."
+  },
+  {
+   "tag": "li",
+   "text": "Gas storage & cleaningDouble-membrane gas storage, desulphurisation and gas drying before upgrading."
+  },
+  {
+   "tag": "li",
+   "text": "Upgrading & compressionCO₂ removal to biomethane quality, then compression to CBG for cascades, dispensing or pipeline."
+  },
+  {
+   "tag": "li",
+   "text": "Digestate managementSolid–liquid separation and a plan for organic fertiliser, reuse or further treatment."
+  },
+  {
+   "tag": "img",
+   "src": "assets/cbg/oekobit-sanamethan-france.jpg",
+   "text": "OEKOBIT biomethane plant Sanamethan, France"
+  },
+  {
+   "tag": "figcaption",
+   "text": "OEKOBIT biomethane plant Sanamethan, France: food-industry waste to RNG."
+  },
+  {
+   "tag": "img",
+   "src": "assets/cbg/oekobit-digesters-piping.jpg",
+   "text": "OEKOBIT digesters with stainless-steel process piping"
+  },
+  {
+   "tag": "figcaption",
+   "text": "OEKOBIT digesters with stainless-steel process piping."
+  },
+  {
+   "tag": "h3",
+   "text": "OEKOBIT Plant Technology"
+  },
+  {
+   "tag": "li",
+   "text": "Substrate-flexible plant concepts"
+  },
+  {
+   "tag": "li",
+   "text": "In-situ concrete digesters with wall insulation"
+  },
+  {
+   "tag": "li",
+   "text": "Stainless-steel multi-circuit heating"
+  },
+  {
+   "tag": "li",
+   "text": "Long-axis, paddle and central agitators"
+  },
+  {
+   "tag": "li",
+   "text": "Double-membrane gas roofs"
+  },
+  {
+   "tag": "li",
+   "text": "Integrated desulphurisation"
+  },
+  {
+   "tag": "li",
+   "text": "Solids dosing with cutting rollers"
+  },
+  {
+   "tag": "li",
+   "text": "Hygienisation for food and abattoir waste"
+  },
+  {
+   "tag": "li",
+   "text": "Process automation and monitoring"
+  },
+  {
+   "tag": "p",
+   "text": "Process route is indicative. Equipment selection and battery limits are fixed in each project proposal."
+  },
+  {
+   "tag": "p",
+   "text": "Gas Upgrading"
+  },
+  {
+   "tag": "h2",
+   "text": "Vehicle-Grade CBG, Engineered by MEGA"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA's MEGA-CBG upgrading system turns raw biogas (55–65% methane) into compressed biogas meeting IS 16087 for vehicle and industrial fuel."
+  },
+  {
+   "tag": "li",
+   "text": "Raw biogas55–65% CH₄"
+  },
+  {
+   "tag": "li",
+   "text": "H₂S removalIron-chelate"
+  },
+  {
+   "tag": "li",
+   "text": "DryingMoisture removal"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ removal2-stage membrane"
+  },
+  {
+   "tag": "li",
+   "text": "Compression250 bar"
+  },
+  {
+   "tag": "li",
+   "text": "CBGIS 16087"
+  },
+  {
+   "tag": "h3",
+   "text": "Typical Performance"
+  },
+  {
+   "tag": "th",
+   "text": "Product Methane"
+  },
+  {
+   "tag": "td",
+   "text": "≥ 97%"
+  },
+  {
+   "tag": "th",
+   "text": "Product CO₂"
+  },
+  {
+   "tag": "td",
+   "text": "≤ 2%"
+  },
+  {
+   "tag": "th",
+   "text": "Methane Recovery"
+  },
+  {
+   "tag": "td",
+   "text": "97–98%"
+  },
+  {
+   "tag": "th",
+   "text": "Membrane Operating Pressure"
+  },
+  {
+   "tag": "td",
+   "text": "12–16 bar(g)"
+  },
+  {
+   "tag": "th",
+   "text": "CBG Delivery Pressure"
+  },
+  {
+   "tag": "td",
+   "text": "250 bar"
+  },
+  {
+   "tag": "th",
+   "text": "Typical Membrane Life"
+  },
+  {
+   "tag": "td",
+   "text": "5–10 years"
+  },
+  {
+   "tag": "h3",
+   "text": "Why It Works"
+  },
+  {
+   "tag": "li",
+   "text": "No water, chemicals or regeneration heat for CO₂ removal"
+  },
+  {
+   "tag": "li",
+   "text": "Stage-2 permeate recycled to cut methane slip"
+  },
+  {
+   "tag": "li",
+   "text": "H₂S turned into recoverable elemental sulphur cake"
+  },
+  {
+   "tag": "li",
+   "text": "Compact and modular: add modules to expand"
+  },
+  {
+   "tag": "li",
+   "text": "PLC-automated, quick start-up and shutdown"
+  },
+  {
+   "tag": "li",
+   "text": "FRP and SS316 construction against corrosion"
+  },
+  {
+   "tag": "h3",
+   "text": "Built for the Feedstocks in Our Markets"
+  },
+  {
+   "tag": "h3",
+   "text": "India"
+  },
+  {
+   "tag": "p",
+   "text": "Sugar-mill press mud, distillery spent wash, paddy straw and other crop residues, cattle dung, napier grass and segregated municipal organic waste."
+  },
+  {
+   "tag": "h3",
+   "text": "South East Asia"
+  },
+  {
+   "tag": "p",
+   "text": "Palm oil mill effluent and empty fruit bunches, cassava and starch residues, sugar and distillery by-products, food-processing waste."
+  },
+  {
+   "tag": "h3",
+   "text": "Africa"
+  },
+  {
+   "tag": "p",
+   "text": "Vinasse and molasses-distillery effluent, sugar-estate residues, abattoir and agro-processing waste, livestock manure."
+  },
+  {
+   "tag": "strong",
+   "text": "3 Revenue Streams"
+  },
+  {
+   "tag": "p",
+   "text": "CBG for transport and industry, organic fertiliser from digestate, and optional CO₂ recovery from the upgrading off-gas using MEGA's CO₂ plant technology."
+  },
+  {
+   "tag": "p",
+   "text": "OEKOBIT Reference Plants"
+  },
+  {
+   "tag": "h2",
+   "text": "Technology Proven on European Plants"
+  },
+  {
+   "tag": "p",
+   "text": "A selection of OEKOBIT plants running on manure, silage, food waste and abattoir residues, the same kinds of substrates available in our markets."
+  },
+  {
+   "tag": "img",
+   "src": "assets/cbg/oekobit-pont-de-loup-belgium.jpg",
+   "text": "OEKOBIT biowaste plant at Pont-de-Loup, Belgium"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Pont-de-Loup, Belgium · biowaste"
+  },
+  {
+   "tag": "img",
+   "src": "assets/cbg/oekobit-guer-france.jpg",
+   "text": "OEKOBIT biomethane plant at Guer, France"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Guer, France · biomethane"
+  },
+  {
+   "tag": "img",
+   "src": "assets/cbg/oekobit-biogas-upgrading.jpg",
+   "text": "OEKOBIT biogas upgrading unit producing RNG"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Biogas upgrading to RNG"
+  },
+  {
+   "tag": "th",
+   "text": "Plant"
+  },
+  {
+   "tag": "th",
+   "text": "Country"
+  },
+  {
+   "tag": "th",
+   "text": "Year"
+  },
+  {
+   "tag": "th",
+   "text": "Main Substrates"
+  },
+  {
+   "tag": "th",
+   "text": "Output"
+  },
+  {
+   "tag": "th",
+   "text": "Biogas, Nm³/yr"
+  },
+  {
+   "tag": "th",
+   "text": "CO₂ Saved, t/yr"
+  },
+  {
+   "tag": "td",
+   "text": "Boppard"
+  },
+  {
+   "tag": "td",
+   "text": "Germany"
+  },
+  {
+   "tag": "td",
+   "text": "2012"
+  },
+  {
+   "tag": "td",
+   "text": "Corn, grass, grain & rye silage"
+  },
+  {
+   "tag": "td",
+   "text": "RNG 700 Nm³/h"
+  },
+  {
+   "tag": "td",
+   "text": "11,650,800"
+  },
+  {
+   "tag": "td",
+   "text": "16,984"
+  },
+  {
+   "tag": "td",
+   "text": "Pont-de-Loup"
+  },
+  {
+   "tag": "td",
+   "text": "Belgium"
+  },
+  {
+   "tag": "td",
+   "text": "2022"
+  },
+  {
+   "tag": "td",
+   "text": "Food, kitchen, grease-trap & fruit waste"
+  },
+  {
+   "tag": "td",
+   "text": "Power 1,600 kWel"
+  },
+  {
+   "tag": "td",
+   "text": "6,657,600"
+  },
+  {
+   "tag": "td",
+   "text": "9,654"
+  },
+  {
+   "tag": "td",
+   "text": "Fessenheim"
+  },
+  {
+   "tag": "td",
+   "text": "France"
+  },
+  {
+   "tag": "td",
+   "text": "2020"
+  },
+  {
+   "tag": "td",
+   "text": "Abattoir residues, vegetable waste, slurry"
+  },
+  {
+   "tag": "td",
+   "text": "RNG 231 Nm³/h"
+  },
+  {
+   "tag": "td",
+   "text": "3,854,100"
+  },
+  {
+   "tag": "td",
+   "text": "5,588"
+  },
+  {
+   "tag": "td",
+   "text": "Sanamethan"
+  },
+  {
+   "tag": "td",
+   "text": "France"
+  },
+  {
+   "tag": "td",
+   "text": "2022"
+  },
+  {
+   "tag": "td",
+   "text": "Vegetable waste, potato peels, spent grain"
+  },
+  {
+   "tag": "td",
+   "text": "RNG 280 Nm³/h"
+  },
+  {
+   "tag": "td",
+   "text": "4,663,708"
+  },
+  {
+   "tag": "td",
+   "text": "6,762"
+  },
+  {
+   "tag": "td",
+   "text": "Guer"
+  },
+  {
+   "tag": "td",
+   "text": "France"
+  },
+  {
+   "tag": "td",
+   "text": "2023"
+  },
+  {
+   "tag": "td",
+   "text": "Cattle slurry, duck manure, silage"
+  },
+  {
+   "tag": "td",
+   "text": "RNG 115 Nm³/h"
+  },
+  {
+   "tag": "td",
+   "text": "1,912,932"
+  },
+  {
+   "tag": "td",
+   "text": "2,774"
+  },
+  {
+   "tag": "td",
+   "text": "Damas et Bettegney"
+  },
+  {
+   "tag": "td",
+   "text": "France"
+  },
+  {
+   "tag": "td",
+   "text": "2019"
+  },
+  {
+   "tag": "td",
+   "text": "Corn & grain silage, straw, cattle manure"
+  },
+  {
+   "tag": "td",
+   "text": "Power 400 kWel"
+  },
+  {
+   "tag": "td",
+   "text": "1,673,100"
+  },
+  {
+   "tag": "td",
+   "text": "2,462"
+  },
+  {
+   "tag": "td",
+   "text": "Frenois"
+  },
+  {
+   "tag": "td",
+   "text": "France"
+  },
+  {
+   "tag": "td",
+   "text": "2018"
+  },
+  {
+   "tag": "td",
+   "text": "Rye, corn & grain silage, cattle slurry"
+  },
+  {
+   "tag": "td",
+   "text": "Power 360 kWel"
+  },
+  {
+   "tag": "td",
+   "text": "1,497,960"
+  },
+  {
+   "tag": "td",
+   "text": "2,172"
+  },
+  {
+   "tag": "p",
+   "text": "Plant data from OEKOBIT's reference brochure; project count as reported by OEKOBIT. RNG = renewable natural gas (biomethane). These are OEKOBIT references, not MEGA projects."
+  },
+  {
+   "tag": "p",
+   "text": "Your EPC Partner"
+  },
+  {
+   "tag": "h2",
+   "text": "MEGA Engineering: From Concept to Commissioning"
+  },
+  {
+   "tag": "p",
+   "text": "Founded in 2010 in Pune, India, MEGA is a technology and EPC company for distillery, bio-ethanol, biogas, CBG, CO₂ and wastewater plants. Our own engineering team and fabrication works take projects from concept through commissioning and after-sales support. MEGA's MEGA-CSTR biodigesters already run in India, Uganda, Tanzania and the Philippines, including repeat orders."
+  },
+  {
+   "tag": "h3",
+   "text": "Engineering"
+  },
+  {
+   "tag": "p",
+   "text": "Chemical, mechanical, piping, civil & structural and E&I engineers working in 2D/3D models linked to fabrication."
+  },
+  {
+   "tag": "h3",
+   "text": "Manufacturing"
+  },
+  {
+   "tag": "p",
+   "text": "Works at Pune, 2 km from ICD Talegaon; equipment to ASME VIII, API 650, PED and IS codes, with in-house NDT."
+  },
+  {
+   "tag": "h3",
+   "text": "Quality & Safety"
+  },
+  {
+   "tag": "p",
+   "text": "ISO 9001, ISO 14001 and ISO 45001 certified by TÜV NORD; project-specific quality plans on every job."
+  },
+  {
+   "tag": "h3",
+   "text": "Who It Is For"
+  },
+  {
+   "tag": "li",
+   "text": "Sugar mills and distilleries"
+  },
+  {
+   "tag": "li",
+   "text": "Agri-business, dairy and livestock farms"
+  },
+  {
+   "tag": "li",
+   "text": "Food, starch and palm oil processors"
+  },
+  {
+   "tag": "li",
+   "text": "Municipal and organic-waste developers"
+  },
+  {
+   "tag": "h3",
+   "text": "What You Get"
+  },
+  {
+   "tag": "li",
+   "text": "One EPC contract, one project manager"
+  },
+  {
+   "tag": "li",
+   "text": "Proven European digestion technology"
+  },
+  {
+   "tag": "li",
+   "text": "Indian engineering and fabrication cost base"
+  },
+  {
+   "tag": "li",
+   "text": "CBG, organic fertiliser and optional CO₂ recovery"
+  },
+  {
+   "tag": "h3",
+   "text": "How a Project Starts"
+  },
+  {
+   "tag": "li",
+   "text": "Feedstock reviewQuantity, seasonality, composition and methane potential."
+  },
+  {
+   "tag": "li",
+   "text": "Concept & feasibilityPlant size, gas use, site and offtake defined with OEKOBIT."
+  },
+  {
+   "tag": "li",
+   "text": "Proposal & contractScope, battery limits and performance basis agreed."
+  },
+  {
+   "tag": "li",
+   "text": "EPC & supportBuild, commission, train operators, support the plant."
+  },
+  {
+   "tag": "h2",
+   "text": "Let's Develop Your CBG Project"
+  },
+  {
+   "tag": "p",
+   "text": "Send us your location, feedstock type and daily quantity, and intended gas use. We will come back with a first technical view."
+  },
+  {
+   "tag": "a",
+   "text": "Download Brochure (PDF)",
+   "href": "/media/brochures/MEGA-OEKOBIT-CBG-Partnership-Brochure.pdf"
+  },
+  {
+   "tag": "p",
+   "text": "Technology partner: OEKOBIT GmbH, Föhren, Germany · www.oekobit-biogas.com. Feedstock acceptance, product specifications and performance commitments are confirmed through assessment and the agreed contract."
+  }
+ ],
+ "evaporation-dryer": [
+  {
+   "tag": "p",
+   "text": "MEGA Engineering designs, manufactures and commissions multiple effect evaporators, MVR and TVR evaporation plants and industrial dryers in Pune, India. Our plants concentrate distillery spent wash, industrial effluent and process liquids while saving steam and recovering clean condensate for reuse."
+  },
+  {
+   "tag": "p",
+   "text": "Selecting the Right Evaporation Plant"
+  },
+  {
+   "tag": "h2",
+   "text": "Every Liquid Behaves Differently"
+  },
+  {
+   "tag": "p",
+   "text": "No single evaporator suits every duty. We choose the evaporator type, the number of effects and the energy scheme from the liquid's own behaviour and the plant's operating conditions."
+  },
+  {
+   "tag": "li",
+   "text": "01Steam EconomyWith energy costs rising, the number of effects and vapour recompression decide how much steam is needed per tonne of water evaporated."
+  },
+  {
+   "tag": "li",
+   "text": "02Scaling and FoulingLiquids that scale or crystallise need forced circulation or scraped surfaces to keep heat transfer steady between cleanings."
+  },
+  {
+   "tag": "li",
+   "text": "03Thermal SensitivityHeat-sensitive products need short residence times and low boiling temperatures, which falling film designs under vacuum provide."
+  },
+  {
+   "tag": "li",
+   "text": "04Condensate QualityEfficient vapour-liquid separators and mist eliminators keep TDS low in the condensate, so the water can be polished and reused."
+  },
+  {
+   "tag": "li",
+   "text": "05Operating Hours and AccessAnnual running hours, cleaning cycles and maintenance access shape the layout, the CIP system and the choice of equipment."
+  },
+  {
+   "tag": "p",
+   "text": "How Multiple Effect Evaporation Works"
+  },
+  {
+   "tag": "h2",
+   "text": "One Charge of Steam, Used Again and Again"
+  },
+  {
+   "tag": "p",
+   "text": "In a multiple-effect evaporation plant, the vapour from each effect heats the next effect, which runs at a lower pressure. Only the first effect needs live steam, so steam consumption falls with every effect added."
+  },
+  {
+   "tag": "h3",
+   "text": "Steam per Kilogram of Water Evaporated"
+  },
+  {
+   "tag": "p",
+   "text": "Indicative values: each extra effect re-uses the vapour once more. TVR and MVR push the economy further."
+  },
+  {
+   "tag": "p",
+   "text": "Evaporator and Dryer Technologies"
+  },
+  {
+   "tag": "h2",
+   "text": "Five Technologies, Combined to Suit Your Process"
+  },
+  {
+   "tag": "p",
+   "text": "Our evaporation systems are tailor-made, standalone or integrated, and often combine falling film, forced circulation and agitated thin film stages for the lowest operating and maintenance cost."
+  },
+  {
+   "tag": "p",
+   "text": "Evaporator"
+  },
+  {
+   "tag": "h3",
+   "text": "Falling Film Evaporator"
+  },
+  {
+   "tag": "dt",
+   "text": "How It Works"
+  },
+  {
+   "tag": "dd",
+   "text": "Liquid flows as a thin film down the inside of heated tubes, with vapour and liquid separated at the bottom."
+  },
+  {
+   "tag": "dt",
+   "text": "Best For"
+  },
+  {
+   "tag": "dd",
+   "text": "Low-viscosity and heat-sensitive liquids, high evaporation rates."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefit"
+  },
+  {
+   "tag": "dd",
+   "text": "Short residence time and high heat transfer at small temperature differences."
+  },
+  {
+   "tag": "p",
+   "text": "Evaporator"
+  },
+  {
+   "tag": "h3",
+   "text": "Forced Circulation Evaporator"
+  },
+  {
+   "tag": "dt",
+   "text": "How It Works"
+  },
+  {
+   "tag": "dd",
+   "text": "A pump circulates the liquid at high velocity through the heater, and it flashes in a separator."
+  },
+  {
+   "tag": "dt",
+   "text": "Best For"
+  },
+  {
+   "tag": "dd",
+   "text": "Scaling, crystallising and viscous liquids, final concentration stages."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefit"
+  },
+  {
+   "tag": "dd",
+   "text": "Long run times between cleanings on difficult liquids."
+  },
+  {
+   "tag": "p",
+   "text": "Dryer"
+  },
+  {
+   "tag": "h3",
+   "text": "Agitated Thin Film Dryer"
+  },
+  {
+   "tag": "dt",
+   "text": "How It Works"
+  },
+  {
+   "tag": "dd",
+   "text": "A rotor spreads the concentrate as a thin film on a heated wall, turning it into a thick paste or powder."
+  },
+  {
+   "tag": "dt",
+   "text": "Best For"
+  },
+  {
+   "tag": "dd",
+   "text": "Very viscous concentrates and solids recovery in ZLD plants."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefit"
+  },
+  {
+   "tag": "dd",
+   "text": "Self-cleaning scraped surface and continuous discharge of solids."
+  },
+  {
+   "tag": "p",
+   "text": "Energy Saving"
+  },
+  {
+   "tag": "h3",
+   "text": "TVR: Thermal Vapour Recompression"
+  },
+  {
+   "tag": "dt",
+   "text": "How It Works"
+  },
+  {
+   "tag": "dd",
+   "text": "A steam jet thermocompressor recompresses part of the vapour and returns it as heating steam."
+  },
+  {
+   "tag": "dt",
+   "text": "Best For"
+  },
+  {
+   "tag": "dd",
+   "text": "Plants with motive steam available and moderate capacities."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefit"
+  },
+  {
+   "tag": "dd",
+   "text": "Higher steam economy with no rotating machinery."
+  },
+  {
+   "tag": "p",
+   "text": "Energy Saving"
+  },
+  {
+   "tag": "h3",
+   "text": "MVR: Mechanical Vapour Recompression"
+  },
+  {
+   "tag": "dt",
+   "text": "How It Works"
+  },
+  {
+   "tag": "dd",
+   "text": "An electrically driven fan or compressor raises the vapour pressure so it can heat the same evaporator again."
+  },
+  {
+   "tag": "dt",
+   "text": "Best For"
+  },
+  {
+   "tag": "dd",
+   "text": "Sites with limited steam and competitive electricity."
+  },
+  {
+   "tag": "dt",
+   "text": "Benefit"
+  },
+  {
+   "tag": "dd",
+   "text": "Very low live-steam consumption and low operating cost."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-evaporation-1-sm.jpg",
+   "text": "Multiple effect evaporation plant in its steel structure, built by MEGA"
+  },
+  {
+   "tag": "p",
+   "text": "The MEGA Advantage"
+  },
+  {
+   "tag": "h2",
+   "text": "Energy-Efficient Evaporation Plants, Built In-House"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA offers the complete system for treating liquid streams and processing condensate for reuse, while keeping energy consumption to a minimum."
+  },
+  {
+   "tag": "li",
+   "text": "Vinasse concentration up to 60% using low-pressure steam or alcohol vapours"
+  },
+  {
+   "tag": "li",
+   "text": "TVR and MVR used wherever they pay back"
+  },
+  {
+   "tag": "li",
+   "text": "Heat integration with the distillation plant"
+  },
+  {
+   "tag": "li",
+   "text": "High-efficiency vapour-liquid separators and mist eliminators for low-TDS condensate"
+  },
+  {
+   "tag": "li",
+   "text": "Fully automatic, operator-friendly plants with CIP provision"
+  },
+  {
+   "tag": "li",
+   "text": "Compact layouts that need less floor area"
+  },
+  {
+   "tag": "p",
+   "text": "Industries and Applications"
+  },
+  {
+   "tag": "h2",
+   "text": "Where Our Evaporators and Dryers Work"
+  },
+  {
+   "tag": "li",
+   "text": "01Distillery Spent WashConcentration of raw and bio-methanated vinasse for drying, cattle-feed concentrate or incineration. Vinasse spray dryer →"
+  },
+  {
+   "tag": "li",
+   "text": "02Zero Liquid DischargeEvaporation and drying as the core of ZLD schemes that recover water from effluent. ZLD systems →"
+  },
+  {
+   "tag": "li",
+   "text": "03Industrial WastewaterConcentration of high-TDS effluent streams that biological treatment cannot handle alone."
+  },
+  {
+   "tag": "li",
+   "text": "04Pharmaceutical and DairyGentle concentration of heat-sensitive process liquids under vacuum."
+  },
+  {
+   "tag": "p",
+   "text": "Project Photography"
+  },
+  {
+   "tag": "h2",
+   "text": "MEGA Evaporation Plants on Site"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/evaporation-mee-plant-sm.jpg",
+   "text": "Multiple Effect Evaporator · Falling film evaporation plant, erection stage"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Multiple Effect EvaporatorFalling film evaporation plant, erection stage"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/evaporation-degasser-stripper-sm.jpg",
+   "text": "Degasser and Stripper · MEE with degassing and condensate stripping"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Degasser and StripperMEE with degassing and condensate stripping"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/evaporation-structure-sm.jpg",
+   "text": "Evaporation Plant Structure · Multiple effect evaporator in a steel structure, completed on site"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Evaporation Plant StructureMultiple effect evaporator in a steel structure, completed on site"
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "A multiple effect evaporator (MEE) is a series of evaporator bodies in which the vapour boiled off in one effect is used as the heating medium for the next. Only the first effect uses live steam, so each additional effect cuts the steam needed per kilogram of water evaporated."
+  },
+  {
+   "tag": "p",
+   "text": "It depends on the liquid. Falling film evaporators suit low-viscosity, heat-sensitive feeds; forced circulation suits scaling, crystallising or viscous liquids; an agitated thin film dryer handles the final, very thick concentrate. MEGA selects the type after reviewing scaling tendency, thermal sensitivity, operating hours and maintenance access."
+  },
+  {
+   "tag": "p",
+   "text": "Both re-use vapour to save energy. Thermal vapour recompression (TVR) uses a steam jet to recompress part of the vapour; mechanical vapour recompression (MVR) uses an electrically driven fan or compressor, so the evaporator runs mainly on power with very little live steam."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. MEGA evaporation plants concentrate raw and bio-methanated spent wash (vinasse) up to 60% using low-pressure steam or alcohol vapours from the distillation plant, as part of a zero liquid discharge scheme or ahead of a vinasse spray dryer."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. Distillation and evaporation can be heat-integrated so that vapours from one section heat the other, which reduces the total steam demand of the distillery."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. MEGA evaporation plants are fully automatic under PLC control, with CIP provision for cleaning and operator-friendly screens."
+  },
+  {
+   "tag": "h2",
+   "text": "Planning an Evaporation or Drying Plant?"
+  },
+  {
+   "tag": "p",
+   "text": "Share your liquid, flow rate, solids and target concentration with our engineers, and we will propose the evaporator configuration and energy scheme that fits."
+  }
+ ],
+ "vinasse-dryer-manufacturer-from-india": [
+  {
+   "tag": "h1",
+   "text": "Vinasse Spray Dryer"
+  },
+  {
+   "tag": "p",
+   "text": "The final step of MEGA's biogas route to zero liquid discharge: an integrated evaporation and spray drying plant that turns concentrated vinasse into a dry, free-flowing potash-rich powder. Designed, engineered, supplied and commissioned by MEGA Engineering."
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-02.jpg",
+   "text": "3D model of a MEGA evaporator and dryer plant structure"
+  },
+  {
+   "tag": "figcaption",
+   "text": "3D model · MEGA BMSW evaporator & dryer plant"
+  },
+  {
+   "tag": "h2",
+   "text": "A Distillery's Nightmare, and a Valuable Waste"
+  },
+  {
+   "tag": "p",
+   "text": "Every litre of ethanol made from molasses leaves behind roughly 8 to 15 litres of vinasse, also called spent wash. It is dark brown, acidic, foul-smelling when it stands, and one of the strongest industrial effluents there is. Yet almost everything in it can be recovered: the organics as biogas, the potassium as fertiliser, the solids as cattle feed, and the water for reuse."
+  },
+  {
+   "tag": "h3",
+   "text": "Why It Is a Nightmare"
+  },
+  {
+   "tag": "li",
+   "text": "Volume: many times the ethanol produced, every day the distillery runs"
+  },
+  {
+   "tag": "li",
+   "text": "Strength: COD of 80,000–120,000 mg/L and BOD of 40,000–60,000 mg/L"
+  },
+  {
+   "tag": "li",
+   "text": "Acidity and colour: pH 3.5–4.5 and a persistent dark brown colour"
+  },
+  {
+   "tag": "li",
+   "text": "Salts: heavy loads of potassium, chlorides and sulphates"
+  },
+  {
+   "tag": "li",
+   "text": "Odour: turns foul if it stands in lagoons"
+  },
+  {
+   "tag": "li",
+   "text": "Regulation: zero liquid discharge is now the norm for molasses distilleries"
+  },
+  {
+   "tag": "p",
+   "text": "You must treat it."
+  },
+  {
+   "tag": "h3",
+   "text": "What It Contains"
+  },
+  {
+   "tag": "th",
+   "text": "Organic Matter"
+  },
+  {
+   "tag": "th",
+   "text": "Inorganic Matter"
+  },
+  {
+   "tag": "td",
+   "text": "Polymers, carbohydrates"
+  },
+  {
+   "tag": "td",
+   "text": "Chlorides"
+  },
+  {
+   "tag": "td",
+   "text": "Potassium"
+  },
+  {
+   "tag": "td",
+   "text": "Waxes"
+  },
+  {
+   "tag": "td",
+   "text": "Carbonates"
+  },
+  {
+   "tag": "td",
+   "text": "Calcium"
+  },
+  {
+   "tag": "td",
+   "text": "Vitamins"
+  },
+  {
+   "tag": "td",
+   "text": "Sulphates"
+  },
+  {
+   "tag": "td",
+   "text": "Magnesium"
+  },
+  {
+   "tag": "td",
+   "text": "Organic acids: acetic, valeric, propionic, butyric"
+  },
+  {
+   "tag": "td",
+   "text": "Oxides"
+  },
+  {
+   "tag": "td",
+   "text": "Silica"
+  },
+  {
+   "tag": "td",
+   "text": "Proteins"
+  },
+  {
+   "tag": "td",
+   "text": "Nitrates"
+  },
+  {
+   "tag": "td",
+   "text": "Manganese"
+  },
+  {
+   "tag": "td",
+   "text": "Starch"
+  },
+  {
+   "tag": "td",
+   "text": "Sodium"
+  },
+  {
+   "tag": "td",
+   "text": "Gums"
+  },
+  {
+   "tag": "td",
+   "text": "Iron"
+  },
+  {
+   "tag": "h3",
+   "text": "Raw vs Bio-Methanated Vinasse"
+  },
+  {
+   "tag": "p",
+   "text": "Anaerobic digestion turns most of the organic load into biogas and neutralises the liquid. The salts, and with them the potash value, stay in the bio-methanated spent wash (BMSW)."
+  },
+  {
+   "tag": "th",
+   "text": "Parameter"
+  },
+  {
+   "tag": "th",
+   "text": "Raw Vinasse"
+  },
+  {
+   "tag": "th",
+   "text": "BMSW"
+  },
+  {
+   "tag": "th",
+   "text": "What Digestion Does"
+  },
+  {
+   "tag": "td",
+   "text": "pH"
+  },
+  {
+   "tag": "td",
+   "text": "3.5 – 4.5"
+  },
+  {
+   "tag": "td",
+   "text": "6.8 – 8.5"
+  },
+  {
+   "tag": "td",
+   "text": "Neutralised"
+  },
+  {
+   "tag": "td",
+   "text": "COD, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "80,000 – 120,000"
+  },
+  {
+   "tag": "td",
+   "text": "25,000 – 40,000"
+  },
+  {
+   "tag": "td",
+   "text": "About two-thirds removed"
+  },
+  {
+   "tag": "td",
+   "text": "BOD, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "40,000 – 60,000"
+  },
+  {
+   "tag": "td",
+   "text": "5,000 – 10,000"
+  },
+  {
+   "tag": "td",
+   "text": "Mostly removed"
+  },
+  {
+   "tag": "td",
+   "text": "Total solids, w/w"
+  },
+  {
+   "tag": "td",
+   "text": "11 – 15%"
+  },
+  {
+   "tag": "td",
+   "text": "3 – 7%"
+  },
+  {
+   "tag": "td",
+   "text": "Organics leave as gas"
+  },
+  {
+   "tag": "td",
+   "text": "Phosphorus, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "100 – 200"
+  },
+  {
+   "tag": "td",
+   "text": "100 – 200"
+  },
+  {
+   "tag": "td",
+   "text": "Unchanged"
+  },
+  {
+   "tag": "td",
+   "text": "Potassium, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "8,000 – 12,000"
+  },
+  {
+   "tag": "td",
+   "text": "6,000 – 10,000"
+  },
+  {
+   "tag": "td",
+   "text": "Largely retained"
+  },
+  {
+   "tag": "td",
+   "text": "Sulphates, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "4,000 – 5,000"
+  },
+  {
+   "tag": "td",
+   "text": "1,000 – 2,000"
+  },
+  {
+   "tag": "td",
+   "text": "Reduced, H₂S goes to biogas"
+  },
+  {
+   "tag": "td",
+   "text": "Total Kjeldahl nitrogen, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "3,000 – 4,000"
+  },
+  {
+   "tag": "td",
+   "text": "—"
+  },
+  {
+   "tag": "td",
+   "text": "Partly to ammonia"
+  },
+  {
+   "tag": "td",
+   "text": "Chlorides, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "5,000 – 10,000"
+  },
+  {
+   "tag": "td",
+   "text": "5,000 – 10,000"
+  },
+  {
+   "tag": "td",
+   "text": "Unchanged"
+  },
+  {
+   "tag": "td",
+   "text": "Calcium, mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "300 – 1,000"
+  },
+  {
+   "tag": "td",
+   "text": "300 – 1,000"
+  },
+  {
+   "tag": "td",
+   "text": "Unchanged"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Raw vinasseBio-methanated (BMSW)"
+  },
+  {
+   "tag": "h3",
+   "text": "Why It Is Valuable"
+  },
+  {
+   "tag": "h3",
+   "text": "Biogas"
+  },
+  {
+   "tag": "p",
+   "text": "55–60% methane at 4,200–4,500 kcal/Nm³, for the boiler, a gas engine or the dryer's hot air generator."
+  },
+  {
+   "tag": "h3",
+   "text": "Potash-Rich Powder"
+  },
+  {
+   "tag": "p",
+   "text": "Dried solids at 95–97% w/w, carrying the potassium that the vinasse holds."
+  },
+  {
+   "tag": "h3",
+   "text": "Condensed Molasses Soluble"
+  },
+  {
+   "tag": "p",
+   "text": "Concentrate at 70–90 Brix, used as a cattle-feed additive."
+  },
+  {
+   "tag": "h3",
+   "text": "Clean Condensate"
+  },
+  {
+   "tag": "p",
+   "text": "Evaporated water, stripped and polished, recycled to the process."
+  },
+  {
+   "tag": "h2",
+   "text": "Ways to Treat Vinasse"
+  },
+  {
+   "tag": "p",
+   "text": "Local discharge regulations drive the basis of treatment. Distilleries typically use one of three schemes."
+  },
+  {
+   "tag": "h3",
+   "text": "Limitations of the Conventional Methods"
+  },
+  {
+   "tag": "th",
+   "text": "Composting / Ferti-Irrigation"
+  },
+  {
+   "tag": "th",
+   "text": "Incineration Boiler"
+  },
+  {
+   "tag": "td",
+   "text": "Expensive transport to handle huge vinasse volumes"
+  },
+  {
+   "tag": "td",
+   "text": "High capital cost"
+  },
+  {
+   "tag": "td",
+   "text": "Large lagoons and storage needed"
+  },
+  {
+   "tag": "td",
+   "text": "High maintenance cost"
+  },
+  {
+   "tag": "td",
+   "text": "High operating cost"
+  },
+  {
+   "tag": "td",
+   "text": "Limits the technology choice after biogas"
+  },
+  {
+   "tag": "td",
+   "text": "Cannot ferti-irrigate in the rainy season"
+  },
+  {
+   "tag": "td",
+   "text": "Foul smelling if stagnant for some time"
+  },
+  {
+   "tag": "h3",
+   "text": "The MEGA Solution: Design Basis"
+  },
+  {
+   "tag": "p",
+   "text": "Every MEGA vinasse plant is designed around five targets."
+  },
+  {
+   "tag": "h3",
+   "text": "Value-Added Products, Adding Profit"
+  },
+  {
+   "tag": "td",
+   "text": "Fertiliser"
+  },
+  {
+   "tag": "td",
+   "text": "Potash-rich powder at up to 97% w/w solids"
+  },
+  {
+   "tag": "td",
+   "text": "Feedstock"
+  },
+  {
+   "tag": "td",
+   "text": "Condensed molasses soluble at 70–90 Brix"
+  },
+  {
+   "tag": "td",
+   "text": "Fuel"
+  },
+  {
+   "tag": "td",
+   "text": "Biomass briquette"
+  },
+  {
+   "tag": "h2",
+   "text": "Two Ways to Close the Loop on Vinasse"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA delivers both routes to ZLD. The biogas route recovers energy first, then concentrates the bio-methanated spent wash (BMSW) into cattle-feed concentrate or a dry powder. The incineration route concentrates raw vinasse to 55–60 Brix and burns it. In both, the evaporator condensate is polished and recycled. The spray dryer in this catalogue is the last step of the biogas route."
+  },
+  {
+   "tag": "p",
+   "text": "Select a block to see what happens at that step."
+  },
+  {
+   "tag": "h2",
+   "text": "MEGA-CSTR Vinasse Biogas Plant"
+  },
+  {
+   "tag": "p",
+   "text": "A continuous stirred tank reactor digests raw vinasse anaerobically, cutting COD by about two-thirds and producing methane-rich biogas. Central and lateral agitators keep the biomass in suspension; a degasser and lamella clarifier return active sludge to the reactor."
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-03.jpg",
+   "text": "MEGA-CSTR process flow diagram"
+  },
+  {
+   "tag": "p",
+   "text": "Select a numbered point on the diagram."
+  },
+  {
+   "tag": "h3",
+   "text": "Design Basis & Biogas Quality"
+  },
+  {
+   "tag": "td",
+   "text": "Feed COD"
+  },
+  {
+   "tag": "td",
+   "text": "120,000–150,000 mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "Feed BOD"
+  },
+  {
+   "tag": "td",
+   "text": "60,000–75,000 mg/L"
+  },
+  {
+   "tag": "td",
+   "text": "Operating regime"
+  },
+  {
+   "tag": "td",
+   "text": "Mesophilic 36–40 °C or thermophilic 50–55 °C"
+  },
+  {
+   "tag": "td",
+   "text": "Reactor pH"
+  },
+  {
+   "tag": "td",
+   "text": "7.0–7.5, VFA/alkalinity monitored"
+  },
+  {
+   "tag": "td",
+   "text": "Methane / CO₂"
+  },
+  {
+   "tag": "td",
+   "text": "55–60% / 34–40%"
+  },
+  {
+   "tag": "td",
+   "text": "Hydrogen sulphide"
+  },
+  {
+   "tag": "td",
+   "text": "2.5–3.5%"
+  },
+  {
+   "tag": "td",
+   "text": "Calorific value"
+  },
+  {
+   "tag": "td",
+   "text": "4,200–4,500 kcal/Nm³"
+  },
+  {
+   "tag": "td",
+   "text": "Power demand"
+  },
+  {
+   "tag": "td",
+   "text": "0.18–0.2 kW per m³ vinasse"
+  },
+  {
+   "tag": "h3",
+   "text": "Where the Biogas Goes"
+  },
+  {
+   "tag": "li",
+   "text": "Hot air generator for the spray dryer, supporting ZLD"
+  },
+  {
+   "tag": "li",
+   "text": "Gas engine or microturbine for captive power or grid export"
+  },
+  {
+   "tag": "li",
+   "text": "Distillery boiler in place of coal, furnace oil or diesel"
+  },
+  {
+   "tag": "li",
+   "text": "Compressed biogas (CBG) as a transport fuel, after upgrading"
+  },
+  {
+   "tag": "h2",
+   "text": "BMSW Degassing & Multiple Effect Evaporation"
+  },
+  {
+   "tag": "p",
+   "text": "After biomethanation the spent wash carries dissolved CO₂, H₂S and ammonia, at pH 7.5–8.5. Heated directly, these gases flash off and foam the evaporator. MEGA's vacuum degasser removes them first, without steam sparging or antifoam, so the evaporators run clean and the condensate stays clear."
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-04.jpg",
+   "text": "MEGA biomethanated spent wash evaporation plant flow diagram"
+  },
+  {
+   "tag": "p",
+   "text": "Select a numbered point on the diagram."
+  },
+  {
+   "tag": "h3",
+   "text": "MEE Configurations"
+  },
+  {
+   "tag": "th",
+   "text": "Model"
+  },
+  {
+   "tag": "th",
+   "text": "Heating"
+  },
+  {
+   "tag": "th",
+   "text": "Evaporators"
+  },
+  {
+   "tag": "th",
+   "text": "Target"
+  },
+  {
+   "tag": "td",
+   "text": "MEGA-BMSW30"
+  },
+  {
+   "tag": "td",
+   "text": "LP steam"
+  },
+  {
+   "tag": "td",
+   "text": "5 falling film + 1 standby"
+  },
+  {
+   "tag": "td",
+   "text": "30 Brix"
+  },
+  {
+   "tag": "td",
+   "text": "MEGA-BMSW30i"
+  },
+  {
+   "tag": "td",
+   "text": "Alcohol vapours from distillery"
+  },
+  {
+   "tag": "td",
+   "text": "4 falling film + 1 forced circulation + 1 standby"
+  },
+  {
+   "tag": "td",
+   "text": "30 Brix"
+  },
+  {
+   "tag": "td",
+   "text": "MEGA-BMSW40"
+  },
+  {
+   "tag": "td",
+   "text": "LP steam"
+  },
+  {
+   "tag": "td",
+   "text": "4 falling film + 1 forced circulation + 1 standby"
+  },
+  {
+   "tag": "td",
+   "text": "40 Brix"
+  },
+  {
+   "tag": "p",
+   "text": "All models include vacuum degasification and an ammoniacal nitrogen scrubber with heat integration (provision on BMSW30i and BMSW40)."
+  },
+  {
+   "tag": "h3",
+   "text": "Condensate Stripping"
+  },
+  {
+   "tag": "p",
+   "text": "Raw process condensate leaves the evaporator at pH 8.0–9.2, with COD up to 4,000 ppm (mostly ammoniacal nitrogen) and TDS up to 1,500 ppm (mostly VFAs). MEGA's fractional stripping column, heat-integrated with the evaporator, removes these at source and cuts the load on the condensate polishing unit."
+  },
+  {
+   "tag": "li",
+   "text": "Crystal clear process condensate"
+  },
+  {
+   "tag": "li",
+   "text": "No antifoam"
+  },
+  {
+   "tag": "li",
+   "text": "Low downtime, 24 × 7 operation"
+  },
+  {
+   "tag": "li",
+   "text": "Standby calandria"
+  },
+  {
+   "tag": "li",
+   "text": "Less electricity, operator friendly"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-05.jpg",
+   "text": "Turnkey distillery project with biogas and BMSW evaporation"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Turnkey distillery with biogas and BMSW evaporation"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-06.jpg",
+   "text": "MEGA BMSW evaporation plant"
+  },
+  {
+   "tag": "figcaption",
+   "text": "MEGA BMSW evaporation plant"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-07.jpg",
+   "text": "BMSW evaporator plant structure"
+  },
+  {
+   "tag": "figcaption",
+   "text": "BMSW evaporator plant"
+  },
+  {
+   "tag": "h2",
+   "text": "From 5–6% Liquid to 95% Powder in Five Stages"
+  },
+  {
+   "tag": "p",
+   "text": "A multiple effect evaporator removes the cheap water first. The spray dryer then takes the concentrate to a dry powder using hot air from a bagasse or biogas-fired generator."
+  },
+  {
+   "tag": "h3",
+   "text": "Feed"
+  },
+  {
+   "tag": "p",
+   "text": "Bio-methanated vinasse (BMSW) at 5–6% w/w solids enters the evaporation section from the feed tank."
+  },
+  {
+   "tag": "h3",
+   "text": "Evaporate"
+  },
+  {
+   "tag": "p",
+   "text": "Multiple effect evaporator with PHE pre-heater, surface condenser and vacuum system."
+  },
+  {
+   "tag": "h3",
+   "text": "Atomise & Dry"
+  },
+  {
+   "tag": "p",
+   "text": "A rotary atomiser sprays concentrate into hot air at about 250 °C from the bagasse / biogas-fired HAG."
+  },
+  {
+   "tag": "h3",
+   "text": "Separate"
+  },
+  {
+   "tag": "p",
+   "text": "Twin-pair multi-cyclones, a transport cyclone and a pulse-jet bag filter recover the powder."
+  },
+  {
+   "tag": "h3",
+   "text": "Store & Pack"
+  },
+  {
+   "tag": "p",
+   "text": "Powder is conveyed to the product silo and bagged through a stitching machine at the silo bottom."
+  },
+  {
+   "tag": "h2",
+   "text": "Spray Dryer Section, Equipment by Equipment"
+  },
+  {
+   "tag": "p",
+   "text": "Select any item on the drawing to see what it does. Use the stream filters to isolate a flow, or walk through the process step by step. Redrawn from MEGA's spray dryer P&ID, with the equipment tags used on that drawing."
+  },
+  {
+   "tag": "p",
+   "text": "Tip: select an item on the drawing, or tab through items and press Enter."
+  },
+  {
+   "tag": "h2",
+   "text": "Bagasse / Biogas-Fired Hot Air Generator"
+  },
+  {
+   "tag": "p",
+   "text": "The dryer runs on the distillery's own bagasse or biogas. A two-compartment furnace with a pulsating grate burns the fuel, an air heater recovers heat into the combustion air, and a dilution blower delivers hot air at about 250 °C to the spray chamber."
+  },
+  {
+   "tag": "p",
+   "text": "Redrawn from the HAG P&ID in MEGA's spray dryer proposal. Temperatures are design values from that drawing."
+  },
+  {
+   "tag": "h2",
+   "text": "Raw Vinasse Evaporation with Condensate Polishing"
+  },
+  {
+   "tag": "p",
+   "text": "On the incineration route, raw vinasse goes straight to multiple effect evaporation and is concentrated to 55–60 Brix, strong enough to fire in an incineration boiler. The evaporated water does not go to waste: process condensate is treated in a condensate polishing unit (CPU) and recycled to the process."
+  },
+  {
+   "tag": "p",
+   "text": "Select a block, or filter by stream."
+  },
+  {
+   "tag": "h3",
+   "text": "When the Incineration Route Fits"
+  },
+  {
+   "tag": "li",
+   "text": "The distillery wants to use vinasse directly as boiler fuel"
+  },
+  {
+   "tag": "li",
+   "text": "Steam demand is high and an incineration boiler is planned or in place"
+  },
+  {
+   "tag": "li",
+   "text": "Water recovery matters: the CPU returns evaporator condensate to the process"
+  },
+  {
+   "tag": "p",
+   "text": "Weigh against: an incineration boiler carries high capital and maintenance cost."
+  },
+  {
+   "tag": "h3",
+   "text": "MEGA Scope on This Route"
+  },
+  {
+   "tag": "li",
+   "text": "Raw vinasse multiple effect evaporation to 55–60 Brix"
+  },
+  {
+   "tag": "li",
+   "text": "Condensate polishing unit for evaporator condensate"
+  },
+  {
+   "tag": "li",
+   "text": "Maximum heat integration for the highest steam economy"
+  },
+  {
+   "tag": "li",
+   "text": "CIP provision for all evaporators"
+  },
+  {
+   "tag": "li",
+   "text": "PLC-SCADA control with VFDs to save power"
+  },
+  {
+   "tag": "h2",
+   "text": "Key Equipment"
+  },
+  {
+   "tag": "p",
+   "text": "Standard MEGA scope for an integrated vinasse evaporation and spray drying plant. Final sizing, materials and duty points are confirmed in the project datasheets."
+  },
+  {
+   "tag": "h3",
+   "text": "Evaporation Section"
+  },
+  {
+   "tag": "th",
+   "text": "Equipment"
+  },
+  {
+   "tag": "th",
+   "text": "Construction / Type"
+  },
+  {
+   "tag": "td",
+   "text": "Vinasse feed tank"
+  },
+  {
+   "tag": "td",
+   "text": "AISI 304"
+  },
+  {
+   "tag": "td",
+   "text": "Multiple effect evaporator"
+  },
+  {
+   "tag": "td",
+   "text": "AISI 304 / AISI 316"
+  },
+  {
+   "tag": "td",
+   "text": "Feed pre-heater"
+  },
+  {
+   "tag": "td",
+   "text": "PHE, AISI 316 plates"
+  },
+  {
+   "tag": "td",
+   "text": "Surface condenser"
+  },
+  {
+   "tag": "td",
+   "text": "Shell & tube"
+  },
+  {
+   "tag": "td",
+   "text": "Vapour–liquid separator"
+  },
+  {
+   "tag": "td",
+   "text": "—"
+  },
+  {
+   "tag": "td",
+   "text": "Vacuum system"
+  },
+  {
+   "tag": "td",
+   "text": "Water ring type"
+  },
+  {
+   "tag": "td",
+   "text": "CIP system"
+  },
+  {
+   "tag": "td",
+   "text": "Online cleaning"
+  },
+  {
+   "tag": "td",
+   "text": "Process pumps"
+  },
+  {
+   "tag": "td",
+   "text": "CF8 / CF8M wetted parts"
+  },
+  {
+   "tag": "h3",
+   "text": "Spray Dryer Section"
+  },
+  {
+   "tag": "th",
+   "text": "Tag"
+  },
+  {
+   "tag": "th",
+   "text": "Equipment"
+  },
+  {
+   "tag": "th",
+   "text": "Type / Note"
+  },
+  {
+   "tag": "h3",
+   "text": "Hot Air Generator Section"
+  },
+  {
+   "tag": "th",
+   "text": "Tag"
+  },
+  {
+   "tag": "th",
+   "text": "Equipment"
+  },
+  {
+   "tag": "th",
+   "text": "Type / Note"
+  },
+  {
+   "tag": "h2",
+   "text": "Mass Balance at Your Capacity"
+  },
+  {
+   "tag": "p",
+   "text": "Move the sliders to see how feed rate and solids targets change the evaporator and dryer duties. The default is 500 TPD of bio-methanated vinasse at 6% w/w solids."
+  },
+  {
+   "tag": "p",
+   "text": "Solids balance on a w/w basis; condensate is the water removed in the evaporators. Figures are indicative. MEGA confirms every figure in the project proposal."
+  },
+  {
+   "tag": "h2",
+   "text": "Built for Clean Air, Steady Control and Safe Access"
+  },
+  {
+   "tag": "h3",
+   "text": "Air Pollution Control"
+  },
+  {
+   "tag": "li",
+   "text": "Multi-cyclone separation"
+  },
+  {
+   "tag": "li",
+   "text": "Pulse-jet bag filter"
+  },
+  {
+   "tag": "li",
+   "text": "Wet scrubber for exhaust gas"
+  },
+  {
+   "tag": "li",
+   "text": "Designed for non-hazardous area"
+  },
+  {
+   "tag": "li",
+   "text": "Meets environmental and emission norms"
+  },
+  {
+   "tag": "h3",
+   "text": "Automation & Control"
+  },
+  {
+   "tag": "li",
+   "text": "PLC-based, fully automatic operation"
+  },
+  {
+   "tag": "li",
+   "text": "Redundant CPU, communication and power supply"
+  },
+  {
+   "tag": "li",
+   "text": "Centralised MCC and control panels"
+  },
+  {
+   "tag": "li",
+   "text": "Online monitoring of critical parameters"
+  },
+  {
+   "tag": "h3",
+   "text": "Plant Structure"
+  },
+  {
+   "tag": "li",
+   "text": "Pre-fabricated MS structure"
+  },
+  {
+   "tag": "li",
+   "text": "Multi-level access with gratings, staircases, platforms and handrails"
+  },
+  {
+   "tag": "li",
+   "text": "Designed to ASME / IS / AISC standards"
+  },
+  {
+   "tag": "h2",
+   "text": "Proven on Vinasse Since 2010"
+  },
+  {
+   "tag": "li",
+   "text": "Proven vinasse evaporation expertise, with 23+ years of team experience in ethanol and effluent systems"
+  },
+  {
+   "tag": "li",
+   "text": "Energy-efficient drying fired on the plant's own bagasse or biogas"
+  },
+  {
+   "tag": "li",
+   "text": "Robust design for variable feed, with low OPEX and high reliability"
+  },
+  {
+   "tag": "li",
+   "text": "High-efficiency cyclones for fines separation; emissions well below pollution norms"
+  },
+  {
+   "tag": "li",
+   "text": "Easy to clean and maintain; only planned downtime"
+  },
+  {
+   "tag": "li",
+   "text": "Complete EPC-oriented solution with strong after-sales support"
+  },
+  {
+   "tag": "li",
+   "text": "Additional revenue after recovering biogas; three products from a single plant"
+  },
+  {
+   "tag": "li",
+   "text": "Maximum heat integration for the highest steam economy"
+  },
+  {
+   "tag": "li",
+   "text": "No foaming in bio-methanated evaporation; crystal clear condensate recovery"
+  },
+  {
+   "tag": "li",
+   "text": "CIP provision for all evaporators; self-cleaning scraped surface evaporator"
+  },
+  {
+   "tag": "li",
+   "text": "PLC-SCADA control with variable frequency drives to save power"
+  },
+  {
+   "tag": "li",
+   "text": "Minimum land requirement, low CAPEX and OPEX, environmentally friendly"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-08.jpg",
+   "text": "MEGA vinasse evaporation plant with storage tanks"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Vinasse evaporation plant"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-09.jpg",
+   "text": "MEGA multiple effect evaporator during erection"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Multiple effect evaporator, erection stage"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-10.jpg",
+   "text": "MEGA evaporation plant structure"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Evaporation plant"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-11.jpg",
+   "text": "MEGA multiple effect evaporation plant"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Multiple effect evaporation plant"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-12.jpg",
+   "text": "Spray dryer with evaporation plant"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Spray dryer with evaporation plant"
+  },
+  {
+   "tag": "h2",
+   "text": "Vinasse Dryer Manufacturer from India"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering designs, manufactures and commissions vinasse dryers in Pune, India, for molasses distilleries in India, Africa, South East Asia and Latin America. Each dryer is part of an integrated evaporation and spray drying plant built in our own works and engineered around the distillery's spent wash, fuel and site conditions."
+  },
+  {
+   "tag": "h3",
+   "text": "What Is Vinasse?"
+  },
+  {
+   "tag": "p",
+   "text": "Vinasse, or spent wash, is the liquid left after alcohol is distilled from fermented molasses or cane juice. It is produced at 8 to 15 litres per litre of ethanol, is acidic and dark brown, and carries a very high organic load together with potassium and other salts."
+  },
+  {
+   "tag": "h3",
+   "text": "What Is a Vinasse Dryer?"
+  },
+  {
+   "tag": "p",
+   "text": "A vinasse dryer turns concentrated spent wash into a dry, free-flowing powder. In MEGA's design, a multiple effect evaporator first removes most of the water, then a spray dryer atomises the concentrate into hot air and collects the powder, which can be bagged and sold as a potash-rich fertiliser or used as fuel."
+  },
+  {
+   "tag": "h3",
+   "text": "How Vinasse Drying Works"
+  },
+  {
+   "tag": "p",
+   "text": "Raw or bio-methanated vinasse at 5–6% solids is concentrated to 38–40% in the evaporator. A rotary atomiser sprays the concentrate into hot air at about 250 °C from a bagasse or biogas-fired hot air generator. Water flashes off in the chamber, cyclones and a bag filter recover the powder, and the evaporator condensate is polished for reuse."
+  },
+  {
+   "tag": "h3",
+   "text": "Benefits of Vinasse Drying Systems"
+  },
+  {
+   "tag": "li",
+   "text": "Achieves zero liquid discharge for the distillery"
+  },
+  {
+   "tag": "li",
+   "text": "Recovers potassium as a saleable dry product"
+  },
+  {
+   "tag": "li",
+   "text": "Recycles evaporator condensate as process water"
+  },
+  {
+   "tag": "li",
+   "text": "Runs on the distillery's own bagasse or biogas"
+  },
+  {
+   "tag": "li",
+   "text": "Removes the need for lagoons and seasonal ferti-irrigation"
+  },
+  {
+   "tag": "h3",
+   "text": "Why Choose Mega Engineering?"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA has worked on vinasse treatment since 2010, with a team that brings 23+ years of experience in ethanol and effluent systems. We supply the complete route, from MEGA-CSTR biodigesters and degassing to multiple effect evaporation, spray drying and condensate polishing, fabricated in our 2,500 TPA works near Pune and commissioned by our own engineers."
+  },
+  {
+   "tag": "p",
+   "text": "Talk to Our Engineers →"
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "A vinasse dryer turns concentrated distillery spent wash into a dry, free-flowing, potash-rich powder. In MEGA's design, a multiple effect evaporator first removes most of the water and a spray dryer then atomises the concentrate into hot air."
+  },
+  {
+   "tag": "p",
+   "text": "Roughly 8 to 15 litres of vinasse for every litre of ethanol made from molasses, depending on the fermentation and distillation process."
+  },
+  {
+   "tag": "p",
+   "text": "Vinasse at 5–6% solids is concentrated to 38–40% in the evaporator, and the spray dryer delivers powder at about 95% solids with 5–7% moisture."
+  },
+  {
+   "tag": "p",
+   "text": "The hot air generator is fired on the distillery's own bagasse or biogas and supplies air at about 250 °C."
+  },
+  {
+   "tag": "p",
+   "text": "The dry powder carries the potassium from the vinasse and can be bagged and sold as a potash-rich fertiliser or used as fuel."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. MEGA supplies MEGA-CSTR biodigesters, degassing, multiple effect evaporation, spray drying and condensate polishing, fabricated in our works near Pune and commissioned by our own engineers."
+  }
+ ],
+ "zero-liquid-discharge-system": [
+  {
+   "tag": "p",
+   "text": "MEGA Engineering designs and builds zero liquid discharge (ZLD) systems for distilleries and process industries in India and worldwide. We combine biomethanation, multiple effect evaporation, drying and condensate polishing into one engineered plant that recovers water for reuse and turns dissolved solids into a dry product."
+  },
+  {
+   "tag": "p",
+   "text": "Why Zero Liquid Discharge"
+  },
+  {
+   "tag": "h2",
+   "text": "Turn Effluent into Water, Energy and Product"
+  },
+  {
+   "tag": "p",
+   "text": "High-strength effluent such as distillery spent wash cannot be discharged. A well-engineered ZLD plant meets the regulations and recovers value from every stream."
+  },
+  {
+   "tag": "li",
+   "text": "01RegulationZero liquid discharge is now the norm for molasses distilleries, and discharge limits keep tightening for other industries."
+  },
+  {
+   "tag": "li",
+   "text": "02Water RecoveryEvaporator condensate, once polished, replaces fresh water as process and cooling-tower make-up."
+  },
+  {
+   "tag": "li",
+   "text": "03Energy from EffluentBiomethanation converts the organic load into biogas that can fire the boiler or the dryer's hot air generator."
+  },
+  {
+   "tag": "li",
+   "text": "04Saleable By-ProductsDissolved solids leave as potash-rich powder or cattle-feed concentrate instead of lagoon sludge."
+  },
+  {
+   "tag": "p",
+   "text": "Routes to Zero Liquid Discharge"
+  },
+  {
+   "tag": "h2",
+   "text": "Two Proven Routes for Distillery Spent Wash"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA delivers both routes. The choice depends on the feedstock, the fuel available and the by-product the plant wants to sell."
+  },
+  {
+   "tag": "h3",
+   "text": "Route 1 Biogas Route"
+  },
+  {
+   "tag": "h3",
+   "text": "Route 2 Incineration Route"
+  },
+  {
+   "tag": "p",
+   "text": "What We Deliver"
+  },
+  {
+   "tag": "h2",
+   "text": "A Complete ZLD Plant from One Partner"
+  },
+  {
+   "tag": "p",
+   "text": "We design the process from the effluent's own characteristics and supply every section, rather than a single fixed layout."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/zld-treatment-section-sm.jpg",
+   "text": "Effluent characterisation and treatment section at a distillery"
+  },
+  {
+   "tag": "h3",
+   "text": "Effluent Characterisation"
+  },
+  {
+   "tag": "p",
+   "text": "Laboratory testing and a plant water and energy balance set the basis of design for every ZLD project."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/zld-effluent-plant-sm.jpg",
+   "text": "Biogas digester and effluent treatment plant at a sugar-distillery complex"
+  },
+  {
+   "tag": "h3",
+   "text": "Biomethanation"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA-CSTR digesters remove most of the organic load and produce biogas. CBG plants →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/evaporation-mee-plant-sm.jpg",
+   "text": "Multiple effect evaporator for spent wash concentration"
+  },
+  {
+   "tag": "h3",
+   "text": "Multiple Effect Evaporation"
+  },
+  {
+   "tag": "p",
+   "text": "Falling film and forced circulation evaporators with TVR or MVR concentrate the effluent with high steam economy."
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-02.jpg",
+   "text": "3D model of a MEGA evaporator and spray dryer plant"
+  },
+  {
+   "tag": "h3",
+   "text": "Drying and Solids Handling"
+  },
+  {
+   "tag": "p",
+   "text": "Spray dryers and agitated thin film dryers turn concentrate into a dry, free-flowing product. Vinasse spray dryer →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/water-treatment-plant-sm.jpg",
+   "text": "Illustration of a condensate polishing and water treatment unit"
+  },
+  {
+   "tag": "h3",
+   "text": "Condensate Polishing"
+  },
+  {
+   "tag": "p",
+   "text": "Stripping, biological treatment, filtration and membranes bring condensate to reuse quality."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/zld-site-overview-sm.jpg",
+   "text": "ZLD section integrated with a sugar and distillery complex"
+  },
+  {
+   "tag": "h3",
+   "text": "Plant Integration"
+  },
+  {
+   "tag": "p",
+   "text": "Heat integration with distillation and the boiler, plus automation and controls for the complete ZLD plant."
+  },
+  {
+   "tag": "p",
+   "text": "Project Photography"
+  },
+  {
+   "tag": "h2",
+   "text": "ZLD and Effluent Plants by MEGA"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Sugar-Distillery ComplexEffluent treatment and ZLD section"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Biogas and Treatment SectionDigester, clarifiers and treatment basins"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/water-treatment-skid-sm.jpg",
+   "text": "Water Treatment Skid · Condensate and process water treatment"
+  },
+  {
+   "tag": "figcaption",
+   "text": "Water Treatment SkidCondensate and process water treatment"
+  },
+  {
+   "tag": "p",
+   "text": "Industries We Serve"
+  },
+  {
+   "tag": "h2",
+   "text": "ZLD Systems for High-Strength Effluent"
+  },
+  {
+   "tag": "li",
+   "text": "01Distilleries and Ethanol PlantsSpent wash from molasses, cane juice and grain distilleries."
+  },
+  {
+   "tag": "li",
+   "text": "02Sugar IndustryEffluent and condensate from sugar and co-generation plants."
+  },
+  {
+   "tag": "li",
+   "text": "03Chemical and PharmaceuticalHigh-TDS and solvent-bearing effluent streams."
+  },
+  {
+   "tag": "li",
+   "text": "04Food and DairyProcess effluent where water recovery cuts fresh-water demand."
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "A zero liquid discharge (ZLD) system treats industrial effluent so that no liquid leaves the site: the water is recovered and reused, and the dissolved solids leave as a dry product, concentrate or ash."
+  },
+  {
+   "tag": "p",
+   "text": "MEGA delivers two routes. In the biogas route, spent wash is digested to biogas, then degassed and concentrated in a multiple effect evaporator and dried to powder or concentrated to cattle-feed concentrate. In the incineration route, raw spent wash is concentrated to 55–60 Brix and burnt in a boiler. In both, the evaporator condensate is polished and recycled."
+  },
+  {
+   "tag": "p",
+   "text": "Depending on the effluent: pretreatment, biomethanation, degassing, multiple effect evaporation with TVR or MVR, an agitated thin film dryer or spray dryer, and a condensate polishing unit."
+  },
+  {
+   "tag": "p",
+   "text": "Evaporator condensate is treated by stripping, biological treatment, filtration and membranes as needed to reach the target quality, then returned as process or cooling-tower make-up water."
+  },
+  {
+   "tag": "p",
+   "text": "Zero liquid discharge is now the norm for molasses distilleries, and is also used by sugar, chemical, pharmaceutical and other industries with high-strength or high-TDS effluent."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. We start with effluent characterisation and a water and energy balance of the existing plant, then design the evaporation, drying and condensate treatment around it."
+  },
+  {
+   "tag": "h2",
+   "text": "Planning a Zero Liquid Discharge Plant?"
+  },
+  {
+   "tag": "p",
+   "text": "Share your effluent flow, analysis and site utilities with our engineers, and we will propose the ZLD route and equipment that fit your plant."
+  }
+ ],
+ "modular-process-skid": [
+  {
+   "tag": "h1",
+   "text": "Modular Process Skids & Skid-Mounted Plants"
+  },
+  {
+   "tag": "p",
+   "text": "Timely execution, minimum site work. We design, fabricate and assemble complete process units in our own works, so your plant arrives ready to connect."
+  },
+  {
+   "tag": "a",
+   "text": "Download Brochure (PDF)",
+   "href": "/media/brochures/MEGA-Process-Equipment-and-Systems-2026.pdf"
+  },
+  {
+   "tag": "h2",
+   "text": "What Is a Modular Process Skid?"
+  },
+  {
+   "tag": "p",
+   "text": "A process skid is a self-contained system built into a steel frame, or module, for easy transport and installation. One skid can hold a single process step or, combined with others, an entire plant."
+  },
+  {
+   "tag": "p",
+   "text": "Because skids are built in a factory rather than on site, fabrication quality is higher, and the work is safer and easier to control. On site, the skids are placed, connected and commissioned. This means less site labour, less disruption and a shorter project schedule."
+  },
+  {
+   "tag": "h2",
+   "text": "Fermentation to Distillation: Complete Plants on Skids"
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-04.jpg",
+   "text": "Modular fermentation plant skid with plate heat exchangers and stainless steel piping at MEGA Engineering works, Pune"
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-05.jpg",
+   "text": "Modular distillation skid with stainless steel column, process vessels and pumps in a structural frame, MEGA Engineering"
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-06.jpg",
+   "text": "Skid-mounted distillation unit with shell-and-tube heat exchangers and platform railings, fabricated by MEGA Engineering"
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-07.jpg",
+   "text": "Automated valve manifold with sanitary stainless steel piping on a brewhouse skid by MEGA Engineering"
+  },
+  {
+   "tag": "h2",
+   "text": "What We Build on Skids"
+  },
+  {
+   "tag": "li",
+   "text": "Fermentation and distillation units for ethanol and neutral alcohol"
+  },
+  {
+   "tag": "li",
+   "text": "Brewhouse and cellar systems for breweries"
+  },
+  {
+   "tag": "li",
+   "text": "Solvent recovery and stripper units"
+  },
+  {
+   "tag": "li",
+   "text": "Agitated thin-film dryers (ATFD) and evaporation modules"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ recovery and purification units"
+  },
+  {
+   "tag": "li",
+   "text": "Mixing, dosing and CIP skids"
+  },
+  {
+   "tag": "li",
+   "text": "Water treatment and condensate polishing units"
+  },
+  {
+   "tag": "h2",
+   "text": "What Each Skid Includes"
+  },
+  {
+   "tag": "li",
+   "text": "Structural steel frame and platforms"
+  },
+  {
+   "tag": "li",
+   "text": "Process equipment: columns, vessels, exchangers and tanks"
+  },
+  {
+   "tag": "li",
+   "text": "Piping, valves and fittings"
+  },
+  {
+   "tag": "li",
+   "text": "Instrumentation and control elements"
+  },
+  {
+   "tag": "li",
+   "text": "Electrical cabling and junction boxes"
+  },
+  {
+   "tag": "li",
+   "text": "Insulation"
+  },
+  {
+   "tag": "h2",
+   "text": "Advantages of Skid-Mounted Plants"
+  },
+  {
+   "tag": "h3",
+   "text": "Shorter Project Schedule"
+  },
+  {
+   "tag": "p",
+   "text": "Skids are built in our works while your site civil work proceeds in parallel."
+  },
+  {
+   "tag": "h3",
+   "text": "Higher Fabrication Quality"
+  },
+  {
+   "tag": "p",
+   "text": "Welding, piping and inspection are done under controlled factory conditions."
+  },
+  {
+   "tag": "h3",
+   "text": "Lower Site Cost"
+  },
+  {
+   "tag": "p",
+   "text": "Less site labour, erection time and hook-up work."
+  },
+  {
+   "tag": "h3",
+   "text": "Improved Site Safety"
+  },
+  {
+   "tag": "p",
+   "text": "Most work at height and hot work happens in our works, not at your site."
+  },
+  {
+   "tag": "h3",
+   "text": "Designed for Your Space"
+  },
+  {
+   "tag": "p",
+   "text": "Each skid is laid out in 3D to fit your available area, with access for operation and maintenance."
+  },
+  {
+   "tag": "h3",
+   "text": "Suited to Remote Locations"
+  },
+  {
+   "tag": "p",
+   "text": "A strong option where skilled site labour is limited."
+  },
+  {
+   "tag": "h3",
+   "text": "Relocatable"
+  },
+  {
+   "tag": "p",
+   "text": "Skids can be moved or expanded as your needs change."
+  },
+  {
+   "tag": "h3",
+   "text": "Single-Point Responsibility"
+  },
+  {
+   "tag": "p",
+   "text": "One supplier for process design, equipment, piping, electrical and instrumentation."
+  },
+  {
+   "tag": "p",
+   "text": "From our works to your site"
+  },
+  {
+   "tag": "h2",
+   "text": "How We Build Your Skid"
+  },
+  {
+   "tag": "li",
+   "text": "Process designSized for your capacity, feedstock and site conditions."
+  },
+  {
+   "tag": "li",
+   "text": "3D modellingLayout, piping and access designed together, so connections are simple plug-and-play into your plant."
+  },
+  {
+   "tag": "li",
+   "text": "FabricationIn our 2,500 TPA works near Pune, using SS 304/316, carbon steel and special alloys."
+  },
+  {
+   "tag": "li",
+   "text": "Shop assembly and trialsSkids are assembled and checked in our works before dispatch."
+  },
+  {
+   "tag": "li",
+   "text": "InspectionA project-specific quality plan, NDT by ASNT-certified inspectors, and third-party inspection by TÜV, Lloyd's Register, BV, SGS or DNV on request."
+  },
+  {
+   "tag": "li",
+   "text": "DispatchOur works is 2 km from ICD Talegaon, with road links to JNPT port for export worldwide."
+  },
+  {
+   "tag": "li",
+   "text": "Site supportErection supervision, commissioning and after-sales service."
+  },
+  {
+   "tag": "h2",
+   "text": "Codes and Standards"
+  },
+  {
+   "tag": "p",
+   "text": "Equipment on our skids is designed and built to the codes your project requires. MEGA is certified to ISO 9001, ISO 14001 and ISO 45001 by TÜV NORD."
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "Yes. Fermentation, distillation, evaporation and utility sections can each be built as skids and connected on site."
+  },
+  {
+   "tag": "p",
+   "text": "Skids are sized for road and sea transport and shipped from our works through JNPT port."
+  },
+  {
+   "tag": "p",
+   "text": "Yes. Instruments on the skid can be wired to your existing PLC or DCS, or we can supply the automation."
+  },
+  {
+   "tag": "p",
+   "text": "Distillery and ethanol, brewery, food and beverage, pharmaceuticals, chemicals, and oil and gas."
+  },
+  {
+   "tag": "h2",
+   "text": "Planning a Skid-Mounted Plant?"
+  },
+  {
+   "tag": "p",
+   "text": "Send us your process requirement and site details. Our engineers will propose the best modular layout."
+  }
+ ],
+ "critical-process-equipment": [
+  {
+   "tag": "h1",
+   "text": "Critical Process Equipment"
+  },
+  {
+   "tag": "p",
+   "text": "Custom-engineered pressure vessels, heat exchangers, columns, reactors and process equipment for industrial applications."
+  },
+  {
+   "tag": "a",
+   "text": "Download Brochure (PDF)",
+   "href": "/media/brochures/MEGA-Process-Equipment-and-Systems-2026.pdf"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-heat-exchanger.jpg",
+   "text": "Shell-and-tube heat exchanger built by MEGA at its Talegaon works"
+  },
+  {
+   "tag": "figcaption",
+   "text": "MEGA Engineering — project photography"
+  },
+  {
+   "tag": "h2",
+   "text": "Engineering Overview"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA provides design and fabrication of critical process equipment, including pressure vessels, heat exchangers, distillation columns, reactors and storage vessels. Mechanical design, material selection, fabrication and testing are aligned with the application and applicable project codes."
+  },
+  {
+   "tag": "h2",
+   "text": "Capabilities & Equipment"
+  },
+  {
+   "tag": "li",
+   "text": "Pressure vessels and process separators"
+  },
+  {
+   "tag": "li",
+   "text": "Shell-and-tube heat exchangers"
+  },
+  {
+   "tag": "li",
+   "text": "Distillation and absorption columns"
+  },
+  {
+   "tag": "li",
+   "text": "Trays, packing and column internals"
+  },
+  {
+   "tag": "li",
+   "text": "Reactors, tanks and storage vessels"
+  },
+  {
+   "tag": "li",
+   "text": "Fabrication, inspection and testing"
+  },
+  {
+   "tag": "h2",
+   "text": "How the System Works"
+  },
+  {
+   "tag": "p",
+   "text": "Explore the typical engineering stages and integrated equipment sequence."
+  },
+  {
+   "tag": "h2",
+   "text": "Frequently Asked Questions"
+  },
+  {
+   "tag": "p",
+   "text": "Our range includes pressure vessels, heat exchangers, columns, reactors, tanks and bulk handling equipment."
+  },
+  {
+   "tag": "p",
+   "text": "MEGA designs equipment to applicable ASME, TEMA and other project-specific standards."
+  },
+  {
+   "tag": "h2",
+   "text": "Engineer Your Next Project with MEGA"
+  },
+  {
+   "tag": "p",
+   "text": "Discuss process requirements, capacity and supply scope with our engineering team."
+  },
+  {
+   "tag": "h2",
+   "text": "Think Projects! Think MEGA!"
+  },
+  {
+   "tag": "p",
+   "text": "Planning a new process plant, expanding an existing facility or upgrading your operations? MEGA's engineering team is ready to understand your requirements and explore the right solution for your project."
+  }
+ ],
+ "engineering-services": [
+  {
+   "tag": "p",
+   "text": "Process, mechanical, piping and electrical engineering services for ethanol, distillery and chemical plants. Basic to detailed engineering."
+  },
+  {
+   "tag": "h2",
+   "text": "Engineering Services for Industrial Process Plants"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering supports process plant development through multidisciplinary engineering, equipment integration and project execution support."
+  },
+  {
+   "tag": "h3",
+   "text": "Process Engineering"
+  },
+  {
+   "tag": "p",
+   "text": "Process design basis, process flow diagrams, equipment sizing, heat and material balances and process integration."
+  },
+  {
+   "tag": "h3",
+   "text": "Mechanical Engineering"
+  },
+  {
+   "tag": "p",
+   "text": "Equipment specifications, mechanical design coordination, datasheets and fabrication engineering."
+  },
+  {
+   "tag": "h3",
+   "text": "Piping Engineering"
+  },
+  {
+   "tag": "p",
+   "text": "Piping design, layouts, material specifications, isometrics and support coordination."
+  },
+  {
+   "tag": "h3",
+   "text": "Electrical & Instrumentation"
+  },
+  {
+   "tag": "p",
+   "text": "Power distribution coordination, instrumentation, control philosophy and automation interfaces."
+  },
+  {
+   "tag": "h3",
+   "text": "Plant Layout & Coordination"
+  },
+  {
+   "tag": "p",
+   "text": "Equipment arrangements, engineering interfaces and multidisciplinary design coordination."
+  },
+  {
+   "tag": "h3",
+   "text": "Project Engineering Support"
+  },
+  {
+   "tag": "p",
+   "text": "Engineering deliverable coordination, technical procurement support and site engineering interfaces."
+  },
+  {
+   "tag": "h2",
+   "text": "Typical Engineering Deliverables"
+  },
+  {
+   "tag": "li",
+   "text": "Process design basis, PFDs and heat and material balances"
+  },
+  {
+   "tag": "li",
+   "text": "P&IDs, equipment datasheets and specifications"
+  },
+  {
+   "tag": "li",
+   "text": "Plant layouts and 3D models"
+  },
+  {
+   "tag": "li",
+   "text": "Piping layouts, isometrics and material take-offs"
+  },
+  {
+   "tag": "li",
+   "text": "Electrical load lists, instrument lists and control philosophy"
+  },
+  {
+   "tag": "li",
+   "text": "Technical bid evaluation and vendor document review"
+  }
+ ],
+ "project-management-services": [
+  {
+   "tag": "p",
+   "text": "MEGA Engineering manages process plant projects from kick-off to handover, with one team responsible for schedule, cost, quality and safety. Our project managers work alongside our own engineering and manufacturing teams, so decisions are made quickly and interfaces stay under control."
+  },
+  {
+   "tag": "h2",
+   "text": "What We Manage"
+  },
+  {
+   "tag": "li",
+   "text": "Planning and scheduling: project execution plan, milestone schedule and progress tracking"
+  },
+  {
+   "tag": "li",
+   "text": "Engineering coordination: deliverables, approvals and interfaces between disciplines"
+  },
+  {
+   "tag": "li",
+   "text": "Procurement and expediting: vendor selection, purchase orders, follow-up and logistics"
+  },
+  {
+   "tag": "li",
+   "text": "Quality and inspection: project-specific quality plans, NDT and third-party inspection"
+  },
+  {
+   "tag": "li",
+   "text": "Construction management: erection supervision, site safety and subcontractor coordination"
+  },
+  {
+   "tag": "li",
+   "text": "Commissioning and handover: pre-commissioning, start-up, performance runs and documentation"
+  },
+  {
+   "tag": "li",
+   "text": "Reporting: regular progress reports and review meetings with the client team"
+  },
+  {
+   "tag": "h2",
+   "text": "How We Work"
+  },
+  {
+   "tag": "li",
+   "text": "Kick-offScope, schedule, responsibilities and communication plan agreed with the client."
+  },
+  {
+   "tag": "li",
+   "text": "Engineering and procurementDeliverables and orders tracked against the milestone schedule."
+  },
+  {
+   "tag": "li",
+   "text": "ManufacturingEquipment and skids fabricated and inspected in our own works."
+  },
+  {
+   "tag": "li",
+   "text": "Site executionErection supervised by our engineers, with safety and quality checks."
+  },
+  {
+   "tag": "li",
+   "text": "CommissioningStart-up, performance demonstration and handover to the operating team."
+  },
+  {
+   "tag": "h2",
+   "text": "Why It Matters"
+  },
+  {
+   "tag": "p",
+   "text": "With engineering, manufacturing and site execution under one roof, MEGA gives you a single point of contact and single-point responsibility for the whole plant."
+  },
+  {
+   "tag": "p",
+   "text": "Talk to Our Engineers"
+  }
+ ],
+ "industries": [
+  {
+   "tag": "p",
+   "text": "Industries"
+  },
+  {
+   "tag": "h1",
+   "text": "Industries We Serve"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA Engineering designs, manufactures and builds process plants and equipment for these industries, in India and in more than 15 countries."
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-ethanol-1-sm.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Sugar & Distillery"
+  },
+  {
+   "tag": "p",
+   "text": "Ethanol and ENA plants for sugar mills and stand-alone distilleries, with spent wash treatment and CO₂ recovery."
+  },
+  {
+   "tag": "li",
+   "text": "Fuel Ethanol Plants →"
+  },
+  {
+   "tag": "li",
+   "text": "Vinasse Spray Dryer →"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ Recovery Plants →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/cbg/oekobit-sanamethan-france.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Biofuels & Renewable Energy"
+  },
+  {
+   "tag": "p",
+   "text": "Bioethanol, biogas and compressed biogas (CBG) plants that turn crops and organic waste into fuel and energy."
+  },
+  {
+   "tag": "li",
+   "text": "Fuel Ethanol Plants →"
+  },
+  {
+   "tag": "li",
+   "text": "CBG Plants with OEKOBIT →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-07.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Breweries & Beverages"
+  },
+  {
+   "tag": "p",
+   "text": "Brewhouses for craft and commercial breweries, and food-grade CO₂ recovered from fermentation."
+  },
+  {
+   "tag": "li",
+   "text": "Craft Brewery Plants →"
+  },
+  {
+   "tag": "li",
+   "text": "CO₂ Recovery Plants →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/design-image-06.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Chemicals & Pharmaceuticals"
+  },
+  {
+   "tag": "p",
+   "text": "Custom process equipment and modular skids for chemical and pharmaceutical processes."
+  },
+  {
+   "tag": "li",
+   "text": "Critical Process Equipment →"
+  },
+  {
+   "tag": "li",
+   "text": "Modular Process Skids →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/photos/p-evaporation-hero-sm.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Food Processing & Agro-Industry"
+  },
+  {
+   "tag": "p",
+   "text": "Evaporation and drying of process streams, and biogas from agro-processing and food waste."
+  },
+  {
+   "tag": "li",
+   "text": "Evaporation & Dryers →"
+  },
+  {
+   "tag": "li",
+   "text": "CBG Plants →"
+  },
+  {
+   "tag": "img",
+   "src": "assets/vinasse/vinasse-11.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Industrial Wastewater"
+  },
+  {
+   "tag": "p",
+   "text": "Zero liquid discharge systems that recover reusable water and reduce liquid waste discharge."
+  },
+  {
+   "tag": "li",
+   "text": "Zero Liquid Discharge →"
+  },
+  {
+   "tag": "li",
+   "text": "Evaporation & Dryers →"
+  },
+  {
+   "tag": "p",
+   "text": "View All Business Lines →"
+  }
+ ],
+ "downloads": [
+  {
+   "tag": "p",
+   "text": "Downloads"
+  },
+  {
+   "tag": "h1",
+   "text": "Brochures and Flyers"
+  },
+  {
+   "tag": "p",
+   "text": "Download MEGA Engineering brochures to read offline or share with your team."
+  },
+  {
+   "tag": "img",
+   "src": "media/brochures/MEGA-Company-Profile-2026-cover.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Company Profile 2026"
+  },
+  {
+   "tag": "p",
+   "text": "12 pages · PDF · 2.9 MB"
+  },
+  {
+   "tag": "p",
+   "text": "Who we are, proprietary process technologies, business lines, environmental engineering, manufacturing works, quality certifications and global project reach."
+  },
+  {
+   "tag": "a",
+   "text": "Download →",
+   "href": "/media/brochures/MEGA-Company-Profile-2026.pdf"
+  },
+  {
+   "tag": "a",
+   "text": "View PDF",
+   "href": "/media/brochures/MEGA-Company-Profile-2026.pdf"
+  },
+  {
+   "tag": "img",
+   "src": "media/brochures/MEGA-Bio-Ethanol-Brochure-cover.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Bio-Ethanol Brochure"
+  },
+  {
+   "tag": "p",
+   "text": "8 pages · PDF · 17.1 MB"
+  },
+  {
+   "tag": "p",
+   "text": "Sugar- and grain-based bio-ethanol plants: multiple feedstocks, energy-efficient fermentation, distillation and dehydration."
+  },
+  {
+   "tag": "a",
+   "text": "Download →",
+   "href": "/media/brochures/MEGA-Bio-Ethanol-Brochure.pdf"
+  },
+  {
+   "tag": "a",
+   "text": "View PDF",
+   "href": "/media/brochures/MEGA-Bio-Ethanol-Brochure.pdf"
+  },
+  {
+   "tag": "img",
+   "src": "media/brochures/MEGA-Process-Equipment-and-Systems-2026-cover.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "Process Equipment & Systems Brochure"
+  },
+  {
+   "tag": "p",
+   "text": "10 pages · PDF · 8.1 MB"
+  },
+  {
+   "tag": "p",
+   "text": "MEGA's equipment manufacturing division: Talegaon works, design codes, materials, quality and certifications, and the columns, reboilers, condensers, evaporators, tanks and skids we build."
+  },
+  {
+   "tag": "a",
+   "text": "Download →",
+   "href": "/media/brochures/MEGA-Process-Equipment-and-Systems-2026.pdf"
+  },
+  {
+   "tag": "a",
+   "text": "View PDF",
+   "href": "/media/brochures/MEGA-Process-Equipment-and-Systems-2026.pdf"
+  },
+  {
+   "tag": "img",
+   "src": "media/brochures/MEGA-OEKOBIT-CBG-Partnership-Brochure-cover.jpg",
+   "text": ""
+  },
+  {
+   "tag": "h2",
+   "text": "CBG Brochure"
+  },
+  {
+   "tag": "p",
+   "text": "6 pages · PDF · 1.5 MB"
+  },
+  {
+   "tag": "p",
+   "text": "CBG plant process, biogas upgrading performance, feedstocks by market and reference plants."
+  },
+  {
+   "tag": "a",
+   "text": "Download →",
+   "href": "/media/brochures/MEGA-OEKOBIT-CBG-Partnership-Brochure.pdf"
+  },
+  {
+   "tag": "a",
+   "text": "View PDF",
+   "href": "/media/brochures/MEGA-OEKOBIT-CBG-Partnership-Brochure.pdf"
+  }
+ ],
+ "privacy-policy": [
+  {
+   "tag": "h2",
+   "text": "Introduction"
+  },
+  {
+   "tag": "p",
+   "text": "This Privacy Policy applies to Mega.tc and its affiliates (“Mega,” “we,” “us,” or “our”). Mega values the privacy of our customers, users, and anyone who accesses or uses our websites, products, and services. This Privacy Policy explains how we receive Personal Information about you, what Personal Information we collect, and how we use, share, and protect it. By visiting or using this Website and/or by providing Personal Information to Mega, you agree to the terms and practices described in this Privacy Policy."
+  },
+  {
+   "tag": "p",
+   "text": "Mega may be considered the controller and responsible for your personal data under certain privacy and data protection laws. Mega may include a number of related legal entities, the details of which may be provided upon request. This Privacy Policy is issued on behalf of all entities owned or operated by Mega. References to “Mega,” “we,” “us,” or “our” in this Policy mean the appropriate Mega entity responsible for receiving and/or processing your data."
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc is the controller of and responsible for this Website. We collect and process Personal Information for legitimate business purposes, including, without limitation, to manage communications and customer care, deliver and improve services, maintain legal compliance, and, where applicable, based on your consent."
+  },
+  {
+   "tag": "p",
+   "text": "This Privacy Policy applies to information we collect:"
+  },
+  {
+   "tag": "li",
+   "text": "On this Website and its subdomains."
+  },
+  {
+   "tag": "li",
+   "text": "In email, text messages, live chat, and other electronic correspondence between you and this Website and/or Mega employees."
+  },
+  {
+   "tag": "li",
+   "text": "Through mobile or desktop applications you may download from this Website or from Mega that allow direct, non-browser interaction between you and our services."
+  },
+  {
+   "tag": "li",
+   "text": "When you engage with our marketing, advertising, or applications on third-party websites or platforms, if those materials include links to this Privacy Policy."
+  },
+  {
+   "tag": "li",
+   "text": "When you interact with Mega’s representatives, including support staff, sales personnel, or contractors, in connection with your use or purchase of our products or services."
+  },
+  {
+   "tag": "p",
+   "text": "This Privacy Policy does not apply to information collected by:"
+  },
+  {
+   "tag": "li",
+   "text": "Any other means, including data gathered on any other website operated by a third party; or"
+  },
+  {
+   "tag": "li",
+   "text": "Third parties, including through applications, content, or advertising that may link to or be accessible from our Website."
+  },
+  {
+   "tag": "p",
+   "text": "Please read this Privacy Policy carefully so you understand our policies and practices for collecting, using, and disclosing your information."
+  },
+  {
+   "tag": "p",
+   "text": "We reserve the right to update this Privacy Policy at our discretion and at any time (see Changes to Our Privacy Policy). When updates occur, we will post the revised version on this Website and note the date of the change. Your continued use of our Website or continued business relationship with Mega after such updates signifies your acceptance of the revised Policy. We encourage you to review this Privacy Policy regularly."
+  },
+  {
+   "tag": "h2",
+   "text": "What We Mean by Personal Information"
+  },
+  {
+   "tag": "p",
+   "text": "At Mega.tc, we collect data including Personal Information as you engage with us and use our websites, platforms, and related services. The types of Personal Information we may gather include:"
+  },
+  {
+   "tag": "li",
+   "text": "Your full name;"
+  },
+  {
+   "tag": "li",
+   "text": "Mailing or physical address (including billing and delivery details);"
+  },
+  {
+   "tag": "li",
+   "text": "Telephone numbers, mobile numbers, and fax numbers (if applicable);"
+  },
+  {
+   "tag": "li",
+   "text": "Email addresses, IP addresses, and website identifiers;"
+  },
+  {
+   "tag": "li",
+   "text": "Government-issued identifiers, such as tax identification numbers or national identification numbers (for example, a Social Security Number or its equivalent);"
+  },
+  {
+   "tag": "li",
+   "text": "Driver’s license or other official identification details;"
+  },
+  {
+   "tag": "li",
+   "text": "Payment card information, including credit or debit card numbers;"
+  },
+  {
+   "tag": "li",
+   "text": "Banking or financial information you provide when applying for credit or account services;"
+  },
+  {
+   "tag": "li",
+   "text": "Payment details, such as the name of your bank, routing number, and account number;"
+  },
+  {
+   "tag": "li",
+   "text": "Age, date of birth, and signature where needed;"
+  },
+  {
+   "tag": "li",
+   "text": "Insurance or coverage details, including policy identifiers (when relevant to transactions);"
+  },
+  {
+   "tag": "li",
+   "text": "Commercial data, such as records of products or services you have purchased, reviewed, or requested, along with purchasing history or preferences;"
+  },
+  {
+   "tag": "li",
+   "text": "Internet or other electronic network activity, including browsing history, search history, and data about how you interact with our websites, apps, or platforms;"
+  },
+  {
+   "tag": "li",
+   "text": "Geolocation details, such as your general or precise physical location; and"
+  },
+  {
+   "tag": "li",
+   "text": "Insights or inferences drawn from other Personal Information, such as user profiles that reflect your interests, preferences, habits, or characteristics. How Mega.Tc Collects Personal Information We gather Personal Information from you in several ways as you engage with our services, including this Site. Specifically, we collect information: Directly from you when you voluntarily provide it to us. Automatically as you browse, use, or interact with our websites, applications, or platforms. From third parties, such as business partners, service providers, or publicly available sources. Information You Provide to Us The data you share with us may include: Details submitted through forms on our websites, such as when you request additional information or create an account. Records and copies of your correspondence, including email addresses and messages, when you contact our support or sales teams. Information you provide when completing Mega.tc’s registration forms, credit or billing applications, or verification documents (e.g., proof of identity, a tax form, or similar paperwork). This may include your name, postal address, email address, phone number, billing address, government-issued identification numbers (such as a tax ID or national ID), payment card details, bank account or routing numbers, citizenship information, and signatures. Details about transactions and purchases you make through our platforms or services. Information We Collect Through Automatic Data Collection Technologies When you navigate and interact with our websites or applications, we may employ automatic tools to collect certain technical and usage data, such as: Information about your visits, including traffic logs, location data, dates and times, pages viewed, features used, and time spent on our websites or apps. Device and network details, including IP addresses, operating systems, browser types, your internet or mobile service provider, device identifiers, and other similar information. Demographic and analytical data, such as your approximate age group, language settings, location, gender (if shared), whether you are a new or returning visitor, how you found our site, and how often you access it. Technologies We Use for Automatic Collection We use several standard technologies to support data collection and improve your experience: Cookies (browser cookies): Small text files placed on your device that help us remember preferences and enhance site performance. While cookies do not identify you personally, they link to your device. You can refuse browser cookies by adjusting your settings; however, some parts of our Site may not function properly if cookies are disabled. For general guidance, visit www.allaboutcookies.org. Flash Cookies: Certain features may use local stored objects (Flash cookies) to save your preferences or navigation data. Flash cookies are managed differently than browser cookies. See “Your Rights and Choices About How We Use and Disclose Your Information” for instructions on managing these settings. Web Beacons: Pages on our Site and some emails may include small electronic files (also called clear gifs, pixel tags, or single-pixel gifs) that allow Mega.tc to measure visitor engagement, track email openings, or monitor the effectiveness of content and system performance. We may combine the information collected automatically with data you provide directly or data we receive from other sources to build a complete understanding of your interactions with us. Third-Party Use of Cookies and Other Tracking Technologies Some content, advertisements, or applications on our Site are delivered by third parties, including ad networks, analytics providers, and content partners. These providers may use cookies, web beacons, or other tracking tools to gather information about your activities across our websites and other online services. They may associate the data with your Personal Information or use it to deliver interest-based advertising or targeted content. Mega.tc does not control how these third parties use their tracking technologies. For questions about an advertisement or specific targeted content, please contact the responsible provider directly. To learn how you can opt out of receiving targeted ads from many providers, refer to Your Rights and Choices About How We Use and Disclose Your Information."
+  },
+  {
+   "tag": "h2",
+   "text": "How We Use Your Information"
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc does not sell your Personal Information."
+  },
+  {
+   "tag": "p",
+   "text": "We use the information we collect about you, or that you provide to us, including any Personal Information, for the following purposes:"
+  },
+  {
+   "tag": "li",
+   "text": "To comply with legal and regulatory obligations, including data protection requirements, anti-fraud measures, and other applicable laws;"
+  },
+  {
+   "tag": "li",
+   "text": "To contact you or your organization regarding commercial services, partnership opportunities, or account-related matters;"
+  },
+  {
+   "tag": "li",
+   "text": "To present our Website, mobile applications, and their contents to you;"
+  },
+  {
+   "tag": "li",
+   "text": "To provide you with information, products, or services that you request from us;"
+  },
+  {
+   "tag": "li",
+   "text": "To fulfill any other purpose for which you provide your Personal Information and/or for which you grant us permission;"
+  },
+  {
+   "tag": "li",
+   "text": "To execute our obligations and enforce our rights under agreements between you and Mega.tc, including billing, account management, and collections;"
+  },
+  {
+   "tag": "li",
+   "text": "To notify you about updates to our Website, services, or policies;"
+  },
+  {
+   "tag": "li",
+   "text": "To protect against fraud, unauthorized use, or illegal activities, and to detect, prevent, or investigate misuse of our services or systems;"
+  },
+  {
+   "tag": "li",
+   "text": "To enhance and personalize your user experience, such as by analyzing traffic, measuring usage trends, and recognizing you on return visits;"
+  },
+  {
+   "tag": "li",
+   "text": "In any other way described when you provide the information; and"
+  },
+  {
+   "tag": "li",
+   "text": "For any other purpose with your explicit consent."
+  },
+  {
+   "tag": "p",
+   "text": "We may also use your information to inform you about Mega.tc’s own products, features, or services that may be relevant to you. If you prefer not to receive promotional messages, please contact us at privacy@mega.tc or follow the instructions provided in our communications. For more details, see Your Rights and Choices About How We Use and Disclose Your Information."
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc may additionally use your Personal Information to create aggregated or anonymized datasets for research, analytics, or statistical purposes by removing identifiers that make the data personally identifiable."
+  },
+  {
+   "tag": "h2",
+   "text": "Disclosure of Your Information"
+  },
+  {
+   "tag": "p",
+   "text": "We may share aggregated or anonymized data about our users, as well as information that does not identify any individual, without restriction."
+  },
+  {
+   "tag": "p",
+   "text": "We may disclose Personal Information that we collect or that you provide, as described in this Privacy Policy:"
+  },
+  {
+   "tag": "li",
+   "text": "To Mega.tc’s subsidiaries, divisions, and affiliated companies for internal operational purposes, including accounting, compliance, and administrative support."
+  },
+  {
+   "tag": "li",
+   "text": "To consultants, auditors, attorneys, hosting providers, marketing partners, and other third parties engaged to support our business operations or compliance requirements, provided they are bound by contractual obligations to keep the information, including Personal Information, confidential and to use it only for the purposes for which it is disclosed."
+  },
+  {
+   "tag": "li",
+   "text": "To a purchaser or other successor in connection with any merger, acquisition, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of Mega.tc’s assets, whether as part of a going concern or as part of bankruptcy, liquidation, or similar proceedings, where Personal Information held by Mega.tc is among the assets transferred."
+  },
+  {
+   "tag": "li",
+   "text": "To fulfill the purpose for which you provide it. For example, if you give us an email address for communications about business opportunities or inquiries, we may use it for that purpose."
+  },
+  {
+   "tag": "li",
+   "text": "For any other purpose disclosed by us when you provide the information."
+  },
+  {
+   "tag": "li",
+   "text": "With your explicit consent."
+  },
+  {
+   "tag": "p",
+   "text": "We may also disclose your Personal Information:"
+  },
+  {
+   "tag": "li",
+   "text": "To comply with a court order, law, or legal process, including responding to any governmental or regulatory requests."
+  },
+  {
+   "tag": "li",
+   "text": "To enforce or apply our Privacy Policy, Terms of Use, terms of sale, or other agreements, including billing and collection obligations."
+  },
+  {
+   "tag": "li",
+   "text": "If we believe disclosure is necessary or appropriate to protect the rights, property, or safety of Mega.tc, our customers, or others. This may include exchanging information with other companies or organizations for the purposes of fraud prevention, security, and credit risk reduction."
+  },
+  {
+   "tag": "h2",
+   "text": "Your Rights and Choices About How We Use and Disclose Your Information"
+  },
+  {
+   "tag": "p",
+   "text": "At Mega.tc, we recognize that you have important rights regarding how we collect, process, and share your Personal Information. These rights may include, but are not limited to, the ability to access the Personal Information we hold about you, request corrections, ask to have your data erased (“right to be forgotten”), limit or object to certain processing activities, and request that your information be transferred to you or a designated third party."
+  },
+  {
+   "tag": "p",
+   "text": "You may choose not to have your information shared with third parties (unless Mega.tc is legally required to disclose it). You may also decline to allow your Personal Information to be used for a purpose materially different from the one for which it was initially collected or later authorized by you."
+  },
+  {
+   "tag": "p",
+   "text": "We take reasonable steps to provide you with opportunities to correct inaccuracies in the Personal Information we maintain about you and to delete your data upon request, except where the effort or cost would be disproportionate to the privacy risk, or if doing so would infringe on the rights of others."
+  },
+  {
+   "tag": "p",
+   "text": "You have the right to know whether we hold Personal Information about you and, if so, to access that data and request corrections if it is inaccurate. In certain cases, you may also oppose the use or disclosure of your data or request that it be deleted. To exercise these rights, you may complete Mega.tc’s Data Subject Access Request Form and contact us as described in the Contact Us section below."
+  },
+  {
+   "tag": "p",
+   "text": "If you wish to update your Personal Information, limit its use or disclosure, request its deletion, or ask any questions, please submit a verified request through Mega.tc’s Data Subject Access Request Form or via the methods described in our Contact Us section. Once your identity (or that of your authorized representative) has been confirmed, we will respond to your request promptly."
+  },
+  {
+   "tag": "p",
+   "text": "We may deny a request to modify or delete data if doing so would violate applicable law, regulatory requirements, or result in inaccurate records."
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc will not discriminate against you for exercising your privacy rights. This means we will not deny goods or services, charge different prices, or offer lower-quality service because you exercised your rights under this policy."
+  },
+  {
+   "tag": "p",
+   "text": "We also provide the following tools to help you control your information:"
+  },
+  {
+   "tag": "li",
+   "text": "Tracking Technologies and Advertising: You may set your browser to block all or some cookies, or to alert you when cookies are being sent. To manage Flash cookies, visit Adobe’s Flash Player settings page. Please note that disabling cookies may limit functionality or access to parts of our Site."
+  },
+  {
+   "tag": "li",
+   "text": "Promotional Offers: If you prefer not to receive marketing communications from Mega.tc about our own or third-party products or services, you may opt out by sending a request to privacy@mega.tc. If you receive promotional emails from us, you can unsubscribe by replying or using the opt-out link provided in the message. This opt-out will not affect transactional communications related to purchases, warranties, or service updates."
+  },
+  {
+   "tag": "li",
+   "text": "Third-Party Advertising: We do not control how third parties collect or use your information for interest-based advertising. However, many third-party networks provide tools that allow you to opt out of targeted ads. For example, you may visit the Network Advertising Initiative (NAI) website to learn more about your choices."
+  },
+  {
+   "tag": "h2",
+   "text": "Children Under the Age Of 13"
+  },
+  {
+   "tag": "p",
+   "text": "The Mega.tc Website is not intended for children under 13 years of age, and we do not knowingly collect Personal Information from anyone in this age group. Individuals under 13 should not provide any information on or through our Website, including their name, address, telephone number, email address, or other identifying details."
+  },
+  {
+   "tag": "p",
+   "text": "If you are under 13, please refrain from submitting any Personal Information to Mega.tc. Should we become aware that we have inadvertently collected or received Personal Information from a child under 13 without verified parental consent, we will promptly delete that data from our records."
+  },
+  {
+   "tag": "p",
+   "text": "If you believe that Mega.tc may hold information about a child under the age of 13, we encourage you to contact us immediately at privacy@mega.tc so we can investigate and take appropriate action."
+  },
+  {
+   "tag": "h2",
+   "text": "Jobs at Mega.Tc"
+  },
+  {
+   "tag": "p",
+   "text": "When you choose to submit a résumé through the careers section of the Mega.tc Website and apply to join our team, please note that you may be redirected to a third-party platform (for example, https://careers.mega.tc/ or another recruitment portal). These pages will carry Mega.tc branding, but they are hosted and maintained by an external service provider."
+  },
+  {
+   "tag": "p",
+   "text": "The Personal Information you provide through this platform will be used exclusively for the purpose for which it is submitted, including the review and processing of your employment application. Your information will be retained only for as long as necessary to meet Mega.tc’s legal, administrative, and recruitment-related requirements."
+  },
+  {
+   "tag": "h2",
+   "text": "Data Security and Data Retention"
+  },
+  {
+   "tag": "p",
+   "text": "At Mega.tc, we are committed to protecting your Personal Information once it has been collected. We use industry-standard physical, administrative, and technical safeguards to help secure your data. Measures are in place to protect your Personal Information from accidental loss as well as unauthorized access, use, modification, or disclosure. All information you provide is stored on secure servers protected by firewalls."
+  },
+  {
+   "tag": "p",
+   "text": "Payment transactions processed through our Website are encrypted using advanced SSL technology."
+  },
+  {
+   "tag": "p",
+   "text": "If, despite these safeguards, we become aware of a data breach involving your Personal Information, we will notify you as required by applicable law or contractual obligations so that you may take appropriate steps to protect yourself. Please note that Mega.tc is not responsible for unauthorized access to your Personal Information by hackers or other parties who obtain access through illegal means, where no negligence by Mega.tc has occurred."
+  },
+  {
+   "tag": "p",
+   "text": "While we strive to keep your information secure, the transmission of data over the Internet is not entirely risk-free. We cannot guarantee the absolute security of Personal Information sent to our Website, and any such transmission is at your own risk. We are not responsible for the circumvention of any privacy settings or security measures contained on our Website."
+  },
+  {
+   "tag": "p",
+   "text": "You may also encounter links on our Site that take you to other websites. Those sites may have different security practices, and we encourage you to review their policies and safeguards."
+  },
+  {
+   "tag": "p",
+   "text": "We will retain your Personal Information for as long as reasonably necessary to fulfill the purposes for which it was collected, including to meet legal, regulatory, tax, accounting, or reporting requirements. In some cases, we may keep your data for a longer period if required to resolve a dispute, respond to a complaint, or if we reasonably believe there is potential for litigation regarding our relationship with you. Certain laws require Mega.tc to maintain customer information such as contact, identity, financial, and transaction data for a minimum of seven (7) years after the customer relationship ends."
+  },
+  {
+   "tag": "p",
+   "text": "Where appropriate, we may anonymize your Personal Information so it can no longer be linked to you. Anonymized data may be used and retained for research, analytical, or statistical purposes without further notice."
+  },
+  {
+   "tag": "h2",
+   "text": "Changes to Our Privacy Policy"
+  },
+  {
+   "tag": "p",
+   "text": "The date of the most recent update to this Privacy Policy is displayed at the top of this page. It is your responsibility to ensure that Mega.tc has a current, active, and deliverable email address for you, and to periodically review this Privacy Policy by visiting our Website for any revisions. By continuing to use Mega.tc’s Website, products, or services after the effective date of any changes, you acknowledge and agree to the updated terms of this Privacy Policy."
+  }
+ ],
+ "terms-of-use": [
+  {
+   "tag": "h2",
+   "text": "Terms of Use"
+  },
+  {
+   "tag": "p",
+   "text": "By accessing this website, www.mega.tc (“Website” or “Site”), you agree to be bound by these Site Terms of Use, all applicable laws, and regulations, and you accept responsibility for compliance with any relevant local laws. If you do not agree with any of these terms, you are prohibited from using or accessing this Site."
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc (“Mega.tc,” “we,” “us,” or “our”) uses cookies and similar technologies to understand how you use our Site and to enhance your browsing experience. This includes tailoring content, delivering relevant advertising, and analyzing Site performance. By continuing to use this Site, you acknowledge and accept our use of cookies, these Terms of Use, and the contents of our Privacy Policy."
+  },
+  {
+   "tag": "p",
+   "text": "Please review our Privacy Policy for important information about the types of data we collect, how we collect and use that data, with whom we share it, and the purposes for which we share it, as well as your rights and options regarding the use and disclosure of your information."
+  },
+  {
+   "tag": "h2",
+   "text": "License"
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc owns and operates this Site. The documents, graphics, text, software, and other materials available on the Site (collectively, the “Site Content”) are protected by copyright and other intellectual property laws. Mega.tc grants you a limited, non-exclusive license (“License”) solely for the purpose of viewing the Site Content as a current or prospective customer, partner, investor, or job applicant of Mega.tc. All copyright, trademark, and proprietary notices appearing on any Site Content must remain intact on any copies you make. Any unauthorized reproduction, modification, distribution, or public display of any Site Content is strictly prohibited. Mega.tc reserves all rights not expressly granted under these Terms of Use."
+  },
+  {
+   "tag": "p",
+   "text": "Under this License you may not:"
+  },
+  {
+   "tag": "li",
+   "text": "modify or adapt the materials;"
+  },
+  {
+   "tag": "li",
+   "text": "attempt to decompile, disassemble, or reverse engineer any software contained on the Site;"
+  },
+  {
+   "tag": "li",
+   "text": "remove any copyright, trademark, or proprietary notices from the materials; or"
+  },
+  {
+   "tag": "li",
+   "text": "transfer the materials to another person or “mirror” the materials on any other server."
+  },
+  {
+   "tag": "p",
+   "text": "This License will automatically terminate if you breach any of these restrictions and may be revoked by Mega.tc at any time. Upon termination of your viewing rights or this License, you must delete or destroy any downloaded materials in your possession, whether stored electronically or in printed form."
+  },
+  {
+   "tag": "h2",
+   "text": "Trademarks"
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc’s name, along with its logos, graphics, and trade names displayed on this Site, are trademarks or service marks of Mega.tc and may not be used without prior written permission in connection with any third-party products, services, or websites. Other trademarks, service marks, and trade names that may appear on the Site remain the property of their respective owners."
+  },
+  {
+   "tag": "h2",
+   "text": "Forward-Looking Statements"
+  },
+  {
+   "tag": "p",
+   "text": "The statements on this Site that relate to future events, Mega.tc’s expectations, or Mega.tc’s future financial or operating performance are forward-looking statements. Mega.tc has attempted to identify forward-looking statements by using words such as “anticipates,” “believes,” “could,” “estimates,” “expects,” “intends,” “may,” “plans,” “potential,” and “predicts,” or the negative of these words. These statements are only predictions and involve known and unknown risks, uncertainties, and other factors that may cause Mega.tc or the broader industry’s actual results and performance to differ materially from those expressed or implied by these statements. These forward-looking statements reflect Mega.tc’s judgment as of the date they are posted. Mega.tc disclaims, however, any intent or obligation to update these forward-looking statements. In addition, please see Mega.tc’s Annual Report or equivalent disclosures under the caption “Risk Factors” for further risks relevant to Mega.tc. You can access Mega.tc’s most recent Annual Report through our corporate website."
+  },
+  {
+   "tag": "h2",
+   "text": "Press Releases"
+  },
+  {
+   "tag": "p",
+   "text": "The information contained within press releases issued by Mega.tc should not be considered accurate or current except as of the date the release was posted. Mega.tc has no intention of updating, and expressly disclaims any obligation to update, the information contained in its press releases. To the extent any information in such releases is forward-looking, it is subject to material risk. Please see the “Forward-Looking Statements” section above."
+  },
+  {
+   "tag": "h2",
+   "text": "Warranty Disclaimer"
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc is providing the Site and all Site Content on an “AS IS, WHERE IS” basis for use at your own risk. Mega.tc disclaims all warranties, whether express, implied, or statutory, including, without limitation, any warranties of title, non-infringement of third-party rights, merchantability, fitness for a particular purpose, accuracy, and quiet enjoyment. Mega.tc does not warrant the accuracy or completeness of the Site Content or any information presented on the Site. Information available on this Site may not be current at the time you access it and may contain errors."
+  },
+  {
+   "tag": "h2",
+   "text": "Limitation of Liability"
+  },
+  {
+   "tag": "p",
+   "text": "In no event shall Mega.tc be liable for any Indirect, incidental, special, exemplary, or consequential damages arising out of or in connection with the site or the site content, including, without limitation, any damages resulting from loss of use, data, or profits, whether or not Mega.tc has been advised of the possibility of such damages, on any theory of liability. Mega.tc’s total cumulative liability in connection with these Terms of use, The site, or the site content, whether in contract, tort, or otherwise, shall not exceed fifty dollars ($50). The foregoing does not affect any liability that cannot be excluded or limited under applicable law."
+  },
+  {
+   "tag": "h2",
+   "text": "Limitation on Time to File Claims"
+  },
+  {
+   "tag": "p",
+   "text": "Any Cause of Action or Claim you may have Arising out of or Relating to these terms of use or the Mega.tc website must be commenced within one (1) year after the cause of action accrues; otherwise, such cause of action or Claim shall be permanently barred."
+  },
+  {
+   "tag": "h2",
+   "text": "Waiver and Severability"
+  },
+  {
+   "tag": "p",
+   "text": "No waiver by Mega.tc of any term or condition set out in these Terms of Use shall be deemed a further or continuing waiver of such term or condition or a waiver of any other term or condition, and any failure of Mega.tc to assert a right or provision under these Terms of Use shall not constitute a waiver of such right or provision."
+  },
+  {
+   "tag": "p",
+   "text": "If any provision of these Terms of Use is held by a court or other tribunal of competent jurisdiction to be invalid, illegal, or unenforceable for any reason, such provision shall be eliminated or limited to the minimum extent necessary so that the remaining provisions of the Terms of Use will continue in full force and effect."
+  },
+  {
+   "tag": "h2",
+   "text": "Governing Law and Jurisdiction"
+  },
+  {
+   "tag": "p",
+   "text": "All matters relating to the Site and these Terms of Use, and any dispute or claim arising from or related to them (including, in each case, non-contractual disputes or claims), shall be governed by and construed in accordance with the internal laws of the State of California, without giving effect to any choice or conflict of law provision or rule (whether of the State of California or any other jurisdiction)."
+  },
+  {
+   "tag": "p",
+   "text": "Any legal suit, action, or proceeding arising out of, or related to, these Terms of Use or the Website shall be instituted exclusively in the federal courts of the United States or the courts of the State of California, in each case located in the City of San Francisco and County of San Francisco. You waive any and all objections to the exercise of jurisdiction over you by such courts and to venue in such courts."
+  },
+  {
+   "tag": "h2",
+   "text": "Geographic Restrictions"
+  },
+  {
+   "tag": "p",
+   "text": "The owner of this Website is based in the State of California, United States. We provide this Website for use only by individuals located within the United States. We make no representation that the Website or any of its content is accessible or appropriate outside of the United States. Access to the Website may not be lawful by certain persons or in certain countries. If you choose to access the Website from outside the United States, you do so on your own initiative and are solely responsible for compliance with all applicable local laws."
+  },
+  {
+   "tag": "h2",
+   "text": "Revisions and Errors"
+  },
+  {
+   "tag": "p",
+   "text": "The content appearing on Mega.tc’s website may include technical, typographical, or visual errors. Mega.tc does not guarantee that any of the content on its website is accurate, complete, or up to date. Mega.tc may modify the content on its website at any time without notice. Mega.tc does not, however, commit to updating the content."
+  },
+  {
+   "tag": "h2",
+   "text": "Links"
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc has not reviewed all of the sites linked to its website and is not responsible for the content of any such linked site. The inclusion of any link does not imply endorsement by Mega.tc of that site. Use of any such linked website is at the user’s own risk."
+  },
+  {
+   "tag": "h2",
+   "text": "Terms of Use Modifications"
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc may revise these Terms of Use for its website at any time without notice. All changes are effective immediately upon posting and apply to all access to and use of the website thereafter. By using this website, you agree to be bound by the then-current version of these Terms of Use."
+  },
+  {
+   "tag": "h2",
+   "text": "Your Comments and Concerns"
+  },
+  {
+   "tag": "p",
+   "text": "This website is operated by Mega.tc. All notices should be sent to the Chief Legal and Administration Officer at the address listed above. All other feedback, comments, requests for technical support, and other communications regarding the website should be directed to: support@mega.tc"
+  }
+ ],
+ "cookie-policy": [
+  {
+   "tag": "h4",
+   "text": "What Are Cookies?"
+  },
+  {
+   "tag": "p",
+   "text": "A cookie is a small file made up of letters and numbers. Cookies store information on the browser of your computer or the hard drive of your mobile device."
+  },
+  {
+   "tag": "h4",
+   "text": "How We Use Cookies?"
+  },
+  {
+   "tag": "p",
+   "text": "We use cookies to distinguish you from other users of our website and to provide a personalized browsing experience. Cookies are used by Mega.tc so that our website can remember your actions while visiting, such as your log-in details, progress with inquiries, or items in your service requests."
+  },
+  {
+   "tag": "h4",
+   "text": "What Type of Cookies Do We Use?"
+  },
+  {
+   "tag": "p",
+   "text": "Cookies can be session cookies or persistent cookies. Session cookies are deleted from your computer when you close your web browser. Persistent cookies remain on your computer until deleted or they reach their expiry date. We use the following cookies:"
+  },
+  {
+   "tag": "h4",
+   "text": "Analytical/Performance Cookies"
+  },
+  {
+   "tag": "p",
+   "text": "These cookies help us recognise and count visitors and see how they navigate our website. This helps us improve our website’s performance, for example, by making it easier for users to find information."
+  },
+  {
+   "tag": "h4",
+   "text": "Functionality Cookies"
+  },
+  {
+   "tag": "p",
+   "text": "These cookies recognise you when you return to our website. This allows us to personalise content, greet you by name, remember your preferences, and support live chat during your browsing."
+  },
+  {
+   "tag": "h4",
+   "text": "Targeting Cookies"
+  },
+  {
+   "tag": "p",
+   "text": "These cookies track your visit, pages viewed, and links followed. We use this information to make our website and advertising more relevant to your interests. We may also share this data with third parties to customise advertisements and allow you to share or like content on other websites."
+  },
+  {
+   "tag": "h4",
+   "text": "What Kind of Information Do We Collect by Using Cookies?"
+  },
+  {
+   "tag": "p",
+   "text": "When you visit our website, we may automatically collect the following types of information: your internet protocol (IP) address, login information, time zone, operating system and platform, details about your visits including the URL you came from, your country, search terms used on our website, services or products you viewed or searched, preferred locations, page response times, download errors, length of visits to certain pages, page interaction details (such as scrolling, clicks, and mouse-overs), and methods used to leave the page. We may collect this information whether or not you have engaged in a service or made an inquiry with Mega.tc."
+  },
+  {
+   "tag": "h4",
+   "text": "Your Permission to Us for Using Cookies and How Do You Block Cookies?"
+  },
+  {
+   "tag": "p",
+   "text": "When you visit our website, we may automatically collect the following types of information: your internet protocol (IP) address, login information, time zone, operating system and platform, details about your visits including the URL you came from, your country, search terms used on our website, services or products you viewed or searched, preferred locations, page response times, download errors, length of visits to certain pages, page interaction details (such as scrolling, clicks, and mouse-overs), and methods used to leave the page. We may collect this information whether or not you have engaged in a service or made an inquiry with Mega.tc."
+  },
+  {
+   "tag": "h4",
+   "text": "How Mega.Tc Can Change the Cookie Policy"
+  },
+  {
+   "tag": "p",
+   "text": "Mega.tc may update this policy from time to time. The date of the latest version will be shown at the top of this page. Changes in technology, laws, or regulatory guidance may require us to inform you about activities that affect your privacy rights. We encourage you to review this page periodically to stay informed about any updates."
+  }
+ ]
+}
