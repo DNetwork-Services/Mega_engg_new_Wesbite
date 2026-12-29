@@ -1,0 +1,2 @@
+const P = n => `assets/photos/${n}.jpg`
+export const aboutImages = ['p-yedeshwari-aerial','mega-workshop-talegaon-sm','team-tank-workshop-sm','team-annual-function-sm','team-annual-function-2-sm','team-brewery-skid-sm','structure-erection-sm','shed-construction-2-sm','brewery-tanks-sm','award-eepc-sm','award-iess-sm','award-philsutech-sm'].map(P).concat('assets/hero-2.jpg', ['mithil-mane','ajay-kulkarni','avinash-kadam','brijesh-budhe'].map(n=>`assets/team/${n}.jpg`))

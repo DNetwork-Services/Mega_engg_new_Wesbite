@@ -1,0 +1,4 @@
+{"name":"mega-web","private":true,"type":"module",
+"scripts":{"images":"node get-images.js","content":"node get-content.js && node get-articles.js","predev":"npm run images && npm run content","dev":"vite","prebuild":"npm run images && npm run content","build":"vite build && node prerender.js","preview":"vite preview"},
+"dependencies":{"dompurify":"^3.2.0","react":"^19.0.0","react-dom":"^19.0.0"},
+"devDependencies":{"puppeteer":"^24.0.0","flag-icons":"7.2.3","cheerio":"^1.0.0","vite":"^7.0.0","@vitejs/plugin-react":"^5.0.0"}}

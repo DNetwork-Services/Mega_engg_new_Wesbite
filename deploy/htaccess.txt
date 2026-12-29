@@ -1,0 +1,8 @@
+# MERGE into the existing .htaccess. Do not overwrite your security headers.
+RewriteEngine On
+RewriteRule ^contact/?$ /contact-mega-engineering-epc-company/ [R=301,L]
+RewriteRule ^about/?$ /about-us/ [R=301,L]
+RewriteRule ^our-blogs/?$ /our-blogs-2/ [R=301,L]
+# WordPress articles added after the build
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^our-blogs-2/[^/]+/?$ /index.html [L]
