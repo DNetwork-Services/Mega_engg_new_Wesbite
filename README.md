@@ -70,3 +70,48 @@ docker compose build web && docker compose create web && docker compose cp web:/
 
 ## 🤖 Automation
 See [docs/HERMES.md](docs/HERMES.md). Start it with `docker compose --profile agent up -d hermes`.
+
+## ⚙️ GitHub Actions
+Workflows are in `.github/workflows/` (hidden folder: press `Cmd+Shift+.` in Finder).
+
+| Workflow | Purpose | Runs | Needs |
+|---|---|---|---|
+| `test.yml` | Builds with Docker and checks pages | Push to `main`, pull requests, manual | Nothing |
+| `lead-watch.yml` | Project news and site check to Telegram | Manual | Telegram secrets; OpenRouter optional |
+| `pages.yml` | Preview on GitHub Pages | Push to `main` | Pages source set to GitHub Actions |
+| `hermes-test.yml` | Optional Hermes trial | Manual | OpenRouter, Tavily, Telegram, `HERMES_MODEL` |
+
+## 🔐 Secrets and variables
+Never put real keys in code, `.env` files in Git, or chat.
+
+### 1. Free OpenRouter key and model
+1. Sign in at https://openrouter.ai, open **Keys**, create a key and copy it.
+2. Use the model ID `openrouter/free`. It picks an available free model, so no purchase is needed.
+3. For one fixed model instead, open https://openrouter.ai/models?pricing=free and copy an ID ending in `:free`.
+
+Without a credit purchase, free models allow about 50 requests a day. A lead watch run uses one. Limits and models can change.
+
+### 2. Telegram
+1. Message **@BotFather**, send `/newbot` and copy the token.
+2. Open your new bot and press **Start**.
+3. Message **@userinfobot** and copy your numeric ID.
+
+### 3. Add them to GitHub
+Repository > **Settings > Secrets and variables > Actions**
+
+**Secrets** tab > New repository secret:
+
+| Name | Value |
+|---|---|
+| `OPENROUTER_API_KEY` | OpenRouter key |
+| `TELEGRAM_BOT_TOKEN` | BotFather token |
+| `TELEGRAM_CHAT_ID` | Your numeric ID |
+
+**Variables** tab > New repository variable:
+
+| Name | Value |
+|---|---|
+| `LLM_MODEL` | `openrouter/free` |
+
+### 4. Run
+**Actions > Lead watch > Run workflow.** Check Telegram. If the list is unfiltered, open the run log and look for `model failed`.

@@ -1,0 +1,23 @@
+name: Lead watch
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "30 3 * * 1"    # Monday 09:00 IST; enable after approval
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4        # remembers what was already sent
+        with:
+          path: agent/state
+          key: leads-${{ github.run_id }}
+          restore-keys: leads-
+      - run: python3 agent/leads.py
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

@@ -1,0 +1,22 @@
+name: Test website (Docker)
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: touch mega-mail-config.php
+      - run: docker compose up -d --build web
+      - name: Check pages and images
+        run: |
+          sleep 5
+          for p in "" about-us/ business-lines/ projects/ our-blogs-2/ contact-mega-engineering-epc-company/ gobardhan-scheme-2026/ assets/mega-logo-light.png assets/photos/distillation-plant-2.jpg; do
+            curl -fsS -o /dev/null "http://localhost:8080/$p" && echo "OK   /$p" || { echo "FAIL /$p"; exit 1; }
+          done
+      - if: failure()
+        run: docker compose logs web
