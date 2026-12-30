@@ -11,7 +11,7 @@ export default function Contact() {
     e.preventDefault(); const form = e.target
     setState({ busy:true, msg:'Sending', ok:false })
     try {
-      const r = await fetch('/api/contact.php', { method:'POST', body:new FormData(form) })
+      const r = await fetch('api/contact.php', { method:'POST', body:new FormData(form) })
       const d = await r.json()
       if (r.ok) form.reset()
       setState({ busy:false, msg:d.message, ok:r.ok })
@@ -29,7 +29,7 @@ export default function Contact() {
       <label>Phone<input type="tel" name="phone" autoComplete="tel" maxLength="30"/></label>
       <label className="wide">Message<textarea name="message" rows="6" required maxLength="4000"/></label>
       <input name="website" className="trap" tabIndex="-1" autoComplete="off" aria-hidden="true"/>
-      <label className="check wide"><input type="checkbox" name="consent" required/> <span>I agree that MEGA may use these details to reply to my enquiry. <a href="/privacy-policy/">Privacy policy</a></span></label>
+      <label className="check wide"><input type="checkbox" name="consent" required/> <span>I agree that MEGA may use these details to reply to my enquiry. <a href="privacy-policy/">Privacy policy</a></span></label>
       <button className="btn wide" disabled={state.busy}>{state.busy ? 'Sending' : 'Send enquiry'}</button><p role="status" className={`wide ${state.ok ? 'sent' : ''}`}>{state.msg}</p></form></section>
     <Maps/></>
 }

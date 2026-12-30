@@ -19,7 +19,7 @@ export default function Insights({ slug }) {
   }, [slug])
   if (!posts) return <section className="center"><p>Loading articles</p></section>
   const one = slug && posts.find(p => p.slug === slug && p.body)
-  if (one) return <section className="post"><a href="/our-blogs-2/">All articles</a><h1>{one.title}</h1><p>{day(one.date)}</p>
+  if (one) return <section className="post"><a href="our-blogs-2/">All articles</a><h1>{one.title}</h1><p>{day(one.date)}</p>
     {one.img && <img src={one.img} alt=""/>}<div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(one.body) }}/></section>
   return <><section className="title"><h1>Insights</h1><p>Technical articles, industry developments and company news.</p></section>
     <section><div className="grid">{[...posts].sort((a,b) => b.date.localeCompare(a.date)).map(p =>

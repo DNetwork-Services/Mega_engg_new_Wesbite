@@ -9,8 +9,9 @@ const browser = await puppeteer.launch({ args: process.env.CI ? ['--no-sandbox']
 const tab = await browser.newPage()
 await tab.emulateMediaFeatures([{ name:'prefers-reduced-motion', value:'reduce' }])
 const out = []
+const base = process.env.BASE_PATH || '/'
 for (const r of routes) {
-  await tab.goto(`http://localhost:4180/${r ? r + '/' : ''}`, { waitUntil:'load' })
+  await tab.goto(`http://localhost:4180${base}${r ? r + '/' : ''}`, { waitUntil:'load' })
   await tab.waitForSelector('main > *')
   await new Promise(done => setTimeout(done, 500))
   out.push([r, await tab.content()]); console.log('pre-rendered', r || 'home')

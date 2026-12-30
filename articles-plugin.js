@@ -27,7 +27,10 @@ export default () => ({
     for (const { slug } of saved) {
       const html = page(slug)
       if (!html) { console.warn('article not copied:', slug); continue }
-      mkdirSync(`dist/${slug}`, { recursive:true }); writeFileSync(`dist/${slug}/index.html`, html)
+      // point root paths at the site folder (needed on github.io)
+      const base = process.env.BASE_PATH || '/'
+      const fixed = html.replace(/(href|src|poster)=(["'])\/(?!\/)/g, `$1=$2${base}`).replace(/url\((["']?)\/(?!\/)/g, `url($1${base}`)
+      mkdirSync(`dist/${slug}`, { recursive:true }); writeFileSync(`dist/${slug}/index.html`, fixed)
     }
     rmSync('dist/articles', { recursive:true, force:true })
   }

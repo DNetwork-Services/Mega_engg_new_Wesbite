@@ -24,7 +24,7 @@ export const Clients = () => <section id="clients"><h2>{t('Trusted by distillers
 export const Reach = () => {
   const mail = m => <a href={`mailto:${m}@mega.tc`} dir="ltr">{m}@mega.tc</a>
   return <div className="reach">
-    <div className="cta"><h2>{t('Get in touch')}</h2><p dir="ltr">Think Projects! Think MEGA!</p><a className="btn" href="/contact-mega-engineering-epc-company/">{t('Talk to our engineers')}</a></div>
+    <div className="cta"><h2>{t('Get in touch')}</h2><p dir="ltr">Think Projects! Think MEGA!</p><a className="btn" href="contact-mega-engineering-epc-company/">{t('Talk to our engineers')}</a></div>
     <dl>
       <div><dt>{t('Phone')}</dt><dd><a href="tel:+917276011520" dir="ltr">+91 72760 11520</a><a href="https://wa.me/918380006704">WhatsApp <bdi dir="ltr">+91 83800 06704</bdi></a></dd></div>
       <div><dt>{t('Email')}</dt><dd><span>{t('Sales')}</span>{mail('sales')}<span>{t('General')}</span>{mail('support')}</dd></div>

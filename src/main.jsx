@@ -26,7 +26,7 @@ function Stats() { return <><section className="stats">{[['2010','established in
       <p className="cert">ISO 9001, ISO 14001 and ISO 45001 certified by TÜV NORD. Distillery projects from 5 to 300 KLPD.</p>
       </> }
 function Lines() { return <section id="build"><h2>{t('What are you planning to build?')}</h2><div className="bento">
-        {lines.map(([name,img,slug,d])=><a className="card" key={slug} href={`/${slug}/`} onPointerMove={tilt} onPointerLeave={flat}><img src={img} alt="" loading="lazy"/><h3>{name}</h3><p>{d}</p></a>)}
+        {lines.map(([name,img,slug,d])=><a className="card" key={slug} href={`${slug}/`} onPointerMove={tilt} onPointerLeave={flat}><img src={img} alt="" loading="lazy"/><h3>{name}</h3><p>{d}</p></a>)}
       </div></section> }
 function Process() { return <section><h2>{t('Our proven process')}</h2><ol className="pipe">{steps.map(([a,b],i)=><li key={a} style={{'--i':i}}><h3>{a}</h3><p>{b}</p></li>)}</ol></section> }
 function Home() { return <><section className="hero">
@@ -34,7 +34,7 @@ function Home() { return <><section className="hero">
         <Molecules/>
         <div><h1>{t('Process plants and equipment, engineered and built in-house')}</h1>
         <p>Turnkey engineering, proprietary process technology and in-house manufacturing for distillery, biofuel, biogas, CO₂ recovery and chemical process plants worldwide.</p>
-        <a className="btn" href="/business-lines/">{t('Explore business lines')}</a></div>
+        <a className="btn" href="business-lines/">{t('Explore business lines')}</a></div>
       </section>
       <Stats/><Plant/><Lines/><section className="cbg"><img className="oeko" src="assets/cbg/oekobit-logo.png" alt="OEKOBIT Group"/><h2>Compressed biogas plants with OEKOBIT, Germany</h2>
         <p>German biogas technology, delivered by MEGA as turnkey EPC projects for India, South East Asia and Africa. 280+ OEKOBIT projects, 97% or more methane in product CBG, 250 bar CBG to IS 16087.</p>
@@ -51,7 +51,7 @@ function Careers() { return <>
 
 function Faqs() { return <>
   <Title h="Frequently asked questions" p="Common questions about ethanol plant setup, project timelines, costs and our services."/>
-  <section className="center"><p>[Placeholder: approved questions and answers to be added]</p><a className="btn" href="/contact-mega-engineering-epc-company/">Ask us a question</a></section></> }
+  <section className="center"><p>[Placeholder: approved questions and answers to be added]</p><a className="btn" href="contact-mega-engineering-epc-company/">Ask us a question</a></section></> }
 
 const routes = { '': Home, 'about-us': About, 'business-lines': () => <><Title h="Business lines" p="Engineering solutions for process industries."/><Lines/></>, projects: ProjectsPage, careers: Careers, faqs: Faqs, 'contact-mega-engineering-epc-company': Contact }
 pageSlugs.forEach(n => { routes[n] = () => <Page name={n}/> })
@@ -62,11 +62,11 @@ function Footer() { return <footer>
   <div className="cols">
     <div><img src="assets/mega-logo-light.png" alt="MEGA Engineering"/><p>Turnkey process plants and equipment for distillery, biofuel, biogas, CO₂ and chemical industries worldwide.</p>
       <p className="social"><a href="https://in.linkedin.com/company/mega-engineering">LinkedIn</a><a href="https://www.facebook.com/DistilleryPlants/">Facebook</a><a href="https://www.youtube.com/@megaengineering8904">YouTube</a></p></div>
-    <div><h3>{t('Solutions')}</h3><ul>{lines.slice(0,6).map(([n,,slug]) => <li key={slug}><a href={`/${slug}/`}>{t(n)}</a></li>)}</ul></div>
-    <div><h3>{t('Company')}</h3><ul>{nav.slice(1).concat([['contact','Contact']]).map(([r,n]) => <li key={r}><a href={r ? `/${r}/` : '/'}>{t(n)}</a></li>)}</ul></div>
+    <div><h3>{t('Solutions')}</h3><ul>{lines.slice(0,6).map(([n,,slug]) => <li key={slug}><a href={`${slug}/`}>{t(n)}</a></li>)}</ul></div>
+    <div><h3>{t('Company')}</h3><ul>{nav.slice(1).concat([['contact','Contact']]).map(([r,n]) => <li key={r}><a href={r ? `${r}/` : './'}>{t(n)}</a></li>)}</ul></div>
     
   </div>
-  <div className="legal"><span>© 2026 MEGA EPC Projects Pvt. Ltd.</span><span>{[['privacy-policy','Privacy policy'],['terms-of-use','Terms of use'],['cookie-policy','Cookie policy']].map(([s,n]) => <a key={s} href={`/${s}/`}>{t(n)}</a>)}</span></div>
+  <div className="legal"><span>© 2026 MEGA EPC Projects Pvt. Ltd.</span><span>{[['privacy-policy','Privacy policy'],['terms-of-use','Terms of use'],['cookie-policy','Cookie policy']].map(([s,n]) => <a key={s} href={`${s}/`}>{t(n)}</a>)}</span></div>
 </footer> }
 
 const titles = { 'about-us':'About us', 'business-lines':'Business lines', projects:'Projects', 'our-blogs-2':'Insights', careers:'Careers', faqs:'FAQs', 'contact-mega-engineering-epc-company':'Contact' }
@@ -79,14 +79,14 @@ const about = {
   'contact-mega-engineering-epc-company':'Contact Mega Engineering, Pune, for ethanol, distillery, biogas and process plant projects.'
 }
 function App() {
-  const read = () => location.pathname.replace(/^\/|\/$/g, '')
+  const read = () => location.pathname.slice(import.meta.env.BASE_URL.length).replace(/\/$/, '')
   const [route, setRoute] = useState(read)
   useEffect(() => {
     const show = () => { setRoute(read()); scrollTo({ top:0, behavior:'instant' }) }
     const click = e => {
       const a = e.target.closest('a')
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey || a.origin !== location.origin) return
-      const base = a.pathname.split('/')[1]
+      const base = a.pathname.slice(import.meta.env.BASE_URL.length).split('/')[0]
       if (!(base in routes) && base !== 'our-blogs-2') return
       e.preventDefault(); history.pushState(null, '', a.pathname); show()
     }
@@ -100,7 +100,7 @@ function App() {
   }, [route])
   const [base, slug] = route.split('/')
   const Page = base === 'our-blogs-2' ? Insights : routes[base] || Home
-  return <><header><a href="/"><img src="assets/mega-logo-light.png" alt="MEGA Engineering"/></a><nav>{nav.map(([r,n]) => <a key={r} href={r ? `/${r}/` : '/'} aria-current={base===r?'page':undefined}>{t(n)}</a>)}<a className="btn" href="/contact-mega-engineering-epc-company/">{t('Talk to our engineers')}</a><Languages/></nav></header>
+  return <><header><a href="./"><img src="assets/mega-logo-light.png" alt="MEGA Engineering"/></a><nav>{nav.map(([r,n]) => <a key={r} href={r ? `${r}/` : './'} aria-current={base===r?'page':undefined}>{t(n)}</a>)}<a className="btn" href="contact-mega-engineering-epc-company/">{t('Talk to our engineers')}</a><Languages/></nav></header>
     <Atmosphere/><Chat/><WhatsApp/><main key={route}><Page slug={slug}/></main><Footer/></>
 }
 createRoot(document.getElementById('root')).render(<App/>)
